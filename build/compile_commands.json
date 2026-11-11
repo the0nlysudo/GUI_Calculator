@@ -1,0 +1,26 @@
+[
+{
+  "directory": "C:/Users/Mehdi B/Documents/NSCS/1st_semester/Algorithms and Static Data Structures/GUI_Calculator/build",
+  "command": "C:/msys64/ucrt64/bin/gcc.exe   -g -o CMakeFiles/GUI_Calculator.dir/source/basic_arithmetic.c.obj -c \"C:/Users/Mehdi B/Documents/NSCS/1st_semester/Algorithms and Static Data Structures/GUI_Calculator/source/basic_arithmetic.c\"",
+  "file": "C:/Users/Mehdi B/Documents/NSCS/1st_semester/Algorithms and Static Data Structures/GUI_Calculator/source/basic_arithmetic.c",
+  "output": "CMakeFiles/GUI_Calculator.dir/source/basic_arithmetic.c.obj"
+},
+{
+  "directory": "C:/Users/Mehdi B/Documents/NSCS/1st_semester/Algorithms and Static Data Structures/GUI_Calculator/build",
+  "command": "C:/msys64/ucrt64/bin/gcc.exe   -g -o CMakeFiles/GUI_Calculator.dir/source/main.c.obj -c \"C:/Users/Mehdi B/Documents/NSCS/1st_semester/Algorithms and Static Data Structures/GUI_Calculator/source/main.c\"",
+  "file": "C:/Users/Mehdi B/Documents/NSCS/1st_semester/Algorithms and Static Data Structures/GUI_Calculator/source/main.c",
+  "output": "CMakeFiles/GUI_Calculator.dir/source/main.c.obj"
+},
+{
+  "directory": "C:/Users/Mehdi B/Documents/NSCS/1st_semester/Algorithms and Static Data Structures/GUI_Calculator/build",
+  "command": "C:/msys64/ucrt64/bin/gcc.exe   -g -o CMakeFiles/GUI_Calculator.dir/source/number_conversion.c.obj -c \"C:/Users/Mehdi B/Documents/NSCS/1st_semester/Algorithms and Static Data Structures/GUI_Calculator/source/number_conversion.c\"",
+  "file": "C:/Users/Mehdi B/Documents/NSCS/1st_semester/Algorithms and Static Data Structures/GUI_Calculator/source/number_conversion.c",
+  "output": "CMakeFiles/GUI_Calculator.dir/source/number_conversion.c.obj"
+},
+{
+  "directory": "C:/Users/Mehdi B/Documents/NSCS/1st_semester/Algorithms and Static Data Structures/GUI_Calculator/build",
+  "command": "C:/msys64/ucrt64/bin/gcc.exe   -g -o CMakeFiles/GUI_Calculator.dir/source/number_theory.c.obj -c \"C:/Users/Mehdi B/Documents/NSCS/1st_semester/Algorithms and Static Data Structures/GUI_Calculator/source/number_theory.c\"",
+  "file": "C:/Users/Mehdi B/Documents/NSCS/1st_semester/Algorithms and Static Data Structures/GUI_Calculator/source/number_theory.c",
+  "output": "CMakeFiles/GUI_Calculator.dir/source/number_theory.c.obj"
+}
+]

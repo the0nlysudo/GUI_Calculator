@@ -1,0 +1,2000 @@
+x : 6116.000000 , square root : 78.204859, error margin : 0.000000
+time : 0.004800 ms
+x : 11533.000000 , square root : 107.391806, error margin : 0.000000
+time : 0.001700 ms
+x : 11726.000000 , square root : 108.286657, error margin : 0.000000
+time : 0.001300 ms
+x : 11860.000000 , square root : 108.903627, error margin : -0.000000
+time : 0.001400 ms
+x : 12013.000000 , square root : 109.603832, error margin : -0.000000
+time : 0.088700 ms
+x : 15014.000000 , square root : 122.531629, error margin : -0.000000
+time : 0.001100 ms
+x : 15148.000000 , square root : 123.077212, error margin : 0.000000
+time : 0.001200 ms
+x : 15275.000000 , square root : 123.592071, error margin : -0.000000
+time : 0.001100 ms
+x : 15403.000000 , square root : 124.108823, error margin : 0.000000
+time : 0.001200 ms
+x : 15520.000000 , square root : 124.579292, error margin : -0.000000
+time : 0.001100 ms
+x : 15658.000000 , square root : 125.131930, error margin : 0.000000
+time : 0.001100 ms
+x : 15772.000000 , square root : 125.586623, error margin : -0.000000
+time : 0.001100 ms
+x : 15889.000000 , square root : 126.051577, error margin : 0.000000
+time : 0.001200 ms
+x : 16007.000000 , square root : 126.518773, error margin : -0.000000
+time : 0.001100 ms
+x : 16125.000000 , square root : 126.984251, error margin : 0.000000
+time : 0.001100 ms
+x : 16226.000000 , square root : 127.381317, error margin : 0.000000
+time : 0.001200 ms
+x : 16340.000000 , square root : 127.828009, error margin : -0.000000
+time : 0.001200 ms
+x : 16451.000000 , square root : 128.261452, error margin : 0.000000
+time : 0.001200 ms
+x : 16562.000000 , square root : 128.693434, error margin : -0.000000
+time : 0.001200 ms
+x : 16680.000000 , square root : 129.151074, error margin : 0.000000
+time : 0.001100 ms
+x : 16791.000000 , square root : 129.580091, error margin : -0.000000
+time : 0.001200 ms
+x : 16902.000000 , square root : 130.007692, error margin : -0.000000
+time : 0.001200 ms
+x : 17016.000000 , square root : 130.445391, error margin : 0.000000
+time : 0.001200 ms
+x : 17127.000000 , square root : 130.870165, error margin : -0.000000
+time : 0.001200 ms
+x : 17238.000000 , square root : 131.293564, error margin : 0.000000
+time : 0.001200 ms
+x : 17346.000000 , square root : 131.704214, error margin : -0.000000
+time : 0.001100 ms
+x : 17457.000000 , square root : 132.124941, error margin : 0.000000
+time : 0.001200 ms
+x : 17568.000000 , square root : 132.544332, error margin : -0.000000
+time : 0.001200 ms
+x : 17676.000000 , square root : 132.951119, error margin : 0.000000
+time : 0.001200 ms
+x : 17777.000000 , square root : 133.330417, error margin : 0.000000
+time : 0.001200 ms
+x : 17908.000000 , square root : 133.820776, error margin : -0.000000
+time : 0.001100 ms
+x : 18015.000000 , square root : 134.219969, error margin : 0.000000
+time : 0.001200 ms
+x : 18126.000000 , square root : 134.632834, error margin : -0.000000
+time : 0.001200 ms
+x : 18237.000000 , square root : 135.044437, error margin : 0.000000
+time : 0.001200 ms
+x : 18342.000000 , square root : 135.432640, error margin : 0.000000
+time : 0.001200 ms
+x : 18453.000000 , square root : 135.841820, error margin : -0.000000
+time : 0.001200 ms
+x : 18570.000000 , square root : 136.271787, error margin : 0.000000
+time : 0.001200 ms
+x : 18678.000000 , square root : 136.667480, error margin : -0.000000
+time : 0.001200 ms
+x : 18786.000000 , square root : 137.062030, error margin : 0.000000
+time : 0.001200 ms
+x : 18887.000000 , square root : 137.429982, error margin : 0.000000
+time : 0.001200 ms
+x : 18998.000000 , square root : 137.833233, error margin : -0.000000
+time : 0.001200 ms
+x : 19109.000000 , square root : 138.235307, error margin : 0.000000
+time : 0.001200 ms
+x : 19217.000000 , square root : 138.625394, error margin : -0.000000
+time : 0.001200 ms
+x : 19328.000000 , square root : 139.025178, error margin : 0.000000
+time : 0.001200 ms
+x : 19433.000000 , square root : 139.402296, error margin : 0.000000
+time : 0.001100 ms
+x : 19544.000000 , square root : 139.799857, error margin : -0.000000
+time : 0.001200 ms
+x : 19655.000000 , square root : 140.196291, error margin : 0.000000
+time : 0.001200 ms
+x : 24902.000000 , square root : 157.803675, error margin : -0.000000
+time : 0.002100 ms
+x : 25056.000000 , square root : 158.290871, error margin : 0.000000
+time : 0.001300 ms
+x : 25167.000000 , square root : 158.641104, error margin : -0.000000
+time : 0.001400 ms
+x : 25281.000000 , square root : 159.000000, error margin : 0.000000
+time : 0.001200 ms
+x : 25386.000000 , square root : 159.329847, error margin : 0.000000
+time : 0.001300 ms
+x : 25500.000000 , square root : 159.687194, error margin : -0.000000
+time : 0.001300 ms
+x : 25614.000000 , square root : 160.043744, error margin : 0.000000
+time : 0.001200 ms
+x : 25729.000000 , square root : 160.402618, error margin : 0.000000
+time : 0.001300 ms
+x : 25836.000000 , square root : 160.735808, error margin : -0.000000
+time : 0.001300 ms
+x : 25947.000000 , square root : 161.080725, error margin : 0.000000
+time : 0.001300 ms
+x : 26052.000000 , square root : 161.406320, error margin : 0.000000
+time : 0.001300 ms
+x : 26166.000000 , square root : 161.759080, error margin : -0.000000
+time : 0.001300 ms
+x : 26274.000000 , square root : 162.092566, error margin : 0.000000
+time : 0.001300 ms
+x : 26388.000000 , square root : 162.443836, error margin : 0.000000
+time : 0.001400 ms
+x : 26499.000000 , square root : 162.785134, error margin : -0.000000
+time : 0.001300 ms
+x : 26610.000000 , square root : 163.125718, error margin : 0.000000
+time : 0.001300 ms
+x : 26721.000000 , square root : 163.465593, error margin : 0.000000
+time : 0.001300 ms
+x : 26832.000000 , square root : 163.804762, error margin : -0.000000
+time : 0.001300 ms
+x : 26943.000000 , square root : 164.143230, error margin : 0.000000
+time : 0.001300 ms
+x : 27058.000000 , square root : 164.493161, error margin : 0.000000
+time : 0.001300 ms
+x : 27165.000000 , square root : 164.818082, error margin : -0.000000
+time : 0.001300 ms
+x : 27280.000000 , square root : 165.166583, error margin : 0.000000
+time : 0.001200 ms
+x : 27387.000000 , square root : 165.490181, error margin : 0.000000
+time : 0.001300 ms
+x : 27499.000000 , square root : 165.828224, error margin : -0.000000
+time : 0.001300 ms
+x : 27610.000000 , square root : 166.162571, error margin : 0.000000
+time : 0.001300 ms
+x : 27724.000000 , square root : 166.505255, error margin : -0.000000
+time : 0.001400 ms
+x : 27835.000000 , square root : 166.838245, error margin : -0.000000
+time : 0.001300 ms
+x : 27946.000000 , square root : 167.170572, error margin : 0.000000
+time : 0.001300 ms
+x : 28057.000000 , square root : 167.502239, error margin : -0.000000
+time : 0.001400 ms
+x : 28168.000000 , square root : 167.833251, error margin : -0.000000
+time : 0.001300 ms
+x : 28279.000000 , square root : 168.163611, error margin : 0.000000
+time : 0.001300 ms
+x : 28387.000000 , square root : 168.484421, error margin : 0.000000
+time : 0.001300 ms
+x : 28498.000000 , square root : 168.813507, error margin : -0.000000
+time : 0.001300 ms
+x : 28609.000000 , square root : 169.141952, error margin : 0.000000
+time : 0.001300 ms
+x : 28723.000000 , square root : 169.478612, error margin : 0.000000
+time : 0.001300 ms
+x : 28831.000000 , square root : 169.796938, error margin : -0.000000
+time : 0.001400 ms
+x : 28945.000000 , square root : 170.132301, error margin : 0.000000
+time : 0.001300 ms
+x : 29053.000000 , square root : 170.449406, error margin : 0.000000
+time : 0.001300 ms
+x : 29164.000000 , square root : 170.774705, error margin : -0.000000
+time : 0.001300 ms
+x : 29275.000000 , square root : 171.099386, error margin : 0.000000
+time : 0.001300 ms
+x : 29386.000000 , square root : 171.423452, error margin : 0.000000
+time : 0.001300 ms
+x : 29497.000000 , square root : 171.746907, error margin : -0.000000
+time : 0.001300 ms
+x : 29608.000000 , square root : 172.069753, error margin : -0.000000
+time : 0.001300 ms
+x : 29726.000000 , square root : 172.412297, error margin : 0.000000
+time : 0.001300 ms
+x : 29837.000000 , square root : 172.733899, error margin : -0.000000
+time : 0.001400 ms
+x : 29948.000000 , square root : 173.054905, error margin : -0.000000
+time : 0.001300 ms
+x : 31796.000000 , square root : 178.314329, error margin : 0.000000
+time : 0.001500 ms
+x : 31920.000000 , square root : 178.661691, error margin : -0.000000
+time : 0.001400 ms
+x : 32031.000000 , square root : 178.972065, error margin : -0.000000
+time : 0.001400 ms
+x : 32145.000000 , square root : 179.290267, error margin : 0.000000
+time : 0.001400 ms
+x : 32260.000000 , square root : 179.610690, error margin : -0.000000
+time : 0.001400 ms
+x : 32371.000000 , square root : 179.919426, error margin : -0.000000
+time : 0.001300 ms
+x : 32482.000000 , square root : 180.227634, error margin : 0.000000
+time : 0.001400 ms
+x : 32593.000000 , square root : 180.535315, error margin : -0.000000
+time : 0.001400 ms
+x : 32704.000000 , square root : 180.842473, error margin : -0.000000
+time : 0.001300 ms
+x : 47.000000 , square root : 6.855655, error margin : -0.000000
+time : 0.000700 ms
+x : 168.000000 , square root : 12.961481, error margin : -0.000000
+time : 0.000700 ms
+x : 272.000000 , square root : 16.492422, error margin : 0.000013
+time : 0.000800 ms
+x : 383.000000 , square root : 19.570386, error margin : -0.000003
+time : 0.000800 ms
+x : 488.000000 , square root : 22.090722, error margin : 0.000000
+time : 0.000800 ms
+x : 582.000000 , square root : 24.124676, error margin : 0.000000
+time : 0.000800 ms
+x : 671.000000 , square root : 25.903668, error margin : -0.000000
+time : 0.000800 ms
+x : 762.000000 , square root : 27.604347, error margin : -0.000001
+time : 0.000800 ms
+x : 860.000000 , square root : 29.325757, error margin : 0.000000
+time : 0.000800 ms
+x : 958.000000 , square root : 30.951575, error margin : -0.000000
+time : 0.000800 ms
+x : 1049.000000 , square root : 32.388269, error margin : 0.000000
+time : 0.000800 ms
+x : 1147.000000 , square root : 33.867388, error margin : -0.000000
+time : 0.000900 ms
+x : 1245.000000 , square root : 35.284558, error margin : 0.000000
+time : 0.000900 ms
+x : 1343.000000 , square root : 36.646964, error margin : -0.000000
+time : 0.000800 ms
+x : 1441.000000 , square root : 37.960506, error margin : -0.000000
+time : 0.000800 ms
+x : 1536.000000 , square root : 39.191836, error margin : 0.000000
+time : 0.000900 ms
+x : 1631.000000 , square root : 40.385641, error margin : 0.000000
+time : 0.000800 ms
+x : 1725.000000 , square root : 41.533119, error margin : -0.000001
+time : 0.000800 ms
+x : 1820.000000 , square root : 42.661458, error margin : -0.000000
+time : 0.000800 ms
+x : 1912.000000 , square root : 43.726422, error margin : -0.000000
+time : 0.000900 ms
+x : 2006.000000 , square root : 44.788391, error margin : -0.000000
+time : 0.000900 ms
+x : 2104.000000 , square root : 45.869380, error margin : -0.000000
+time : 0.000900 ms
+x : 2202.000000 , square root : 46.925473, error margin : -0.000000
+time : 0.000900 ms
+x : 2300.000000 , square root : 47.958315, error margin : -0.000000
+time : 0.000900 ms
+x : 2395.000000 , square root : 48.938737, error margin : -0.000000
+time : 0.000900 ms
+x : 2493.000000 , square root : 49.929951, error margin : -0.000000
+time : 0.000800 ms
+x : 2588.000000 , square root : 50.872389, error margin : -0.000000
+time : 0.000900 ms
+x : 2685.000000 , square root : 51.816986, error margin : -0.000000
+time : 0.000900 ms
+x : 2783.000000 , square root : 52.754147, error margin : -0.000000
+time : 0.000900 ms
+x : 2885.000000 , square root : 53.712196, error margin : -0.000000
+time : 0.000900 ms
+x : 2983.000000 , square root : 54.616847, error margin : -0.000000
+time : 0.000900 ms
+x : 3077.000000 , square root : 55.470713, error margin : 0.000000
+time : 0.000900 ms
+x : 3175.000000 , square root : 56.347138, error margin : 0.000000
+time : 0.000900 ms
+x : 3273.000000 , square root : 57.210139, error margin : 0.000000
+time : 0.000900 ms
+x : 3371.000000 , square root : 58.060313, error margin : 0.000000
+time : 0.000900 ms
+x : 3472.000000 , square root : 58.923679, error margin : -0.000000
+time : 0.000900 ms
+x : 3574.000000 , square root : 59.782941, error margin : -0.000000
+time : 0.001000 ms
+x : 3681.000000 , square root : 60.671245, error margin : -0.000000
+time : 0.001000 ms
+x : 5497.000000 , square root : 74.141756, error margin : 0.000000
+time : 0.001200 ms
+x : 5618.000000 , square root : 74.953319, error margin : -0.000000
+time : 0.001000 ms
+x : 5729.000000 , square root : 75.690158, error margin : -0.000000
+time : 0.001000 ms
+x : 5833.000000 , square root : 76.374079, error margin : 0.000000
+time : 0.001000 ms
+x : 5938.000000 , square root : 77.058419, error margin : 0.000000
+time : 0.001000 ms
+x : 6039.000000 , square root : 77.711003, error margin : -0.000000
+time : 0.000900 ms
+x : 6140.000000 , square root : 78.358152, error margin : 0.000000
+time : 0.001000 ms
+x : 6242.000000 , square root : 79.006329, error margin : -0.000000
+time : 0.001000 ms
+x : 6346.000000 , square root : 79.661785, error margin : -0.000000
+time : 0.001000 ms
+x : 6447.000000 , square root : 80.293213, error margin : 0.000000
+time : 0.000900 ms
+x : 6545.000000 , square root : 80.901174, error margin : -0.000000
+time : 0.001000 ms
+x : 6647.000000 , square root : 81.529136, error margin : -0.000000
+time : 0.001000 ms
+x : 6745.000000 , square root : 82.127949, error margin : 0.000000
+time : 0.001000 ms
+x : 6846.000000 , square root : 82.740558, error margin : -0.000000
+time : 0.001000 ms
+x : 6947.000000 , square root : 83.348665, error margin : 0.000000
+time : 0.001000 ms
+x : 7048.000000 , square root : 83.952367, error margin : 0.000000
+time : 0.001000 ms
+x : 7153.000000 , square root : 84.575410, error margin : -0.000000
+time : 0.001000 ms
+x : 7254.000000 , square root : 85.170417, error margin : 0.000000
+time : 0.001000 ms
+x : 7359.000000 , square root : 85.784614, error margin : -0.000000
+time : 0.001100 ms
+x : 7466.000000 , square root : 86.406018, error margin : 0.000000
+time : 0.058400 ms
+x : 9462.000000 , square root : 97.272812, error margin : 0.000000
+time : 0.001100 ms
+x : 9573.000000 , square root : 97.841709, error margin : -0.000000
+time : 0.001000 ms
+x : 9680.000000 , square root : 98.386991, error margin : 0.000000
+time : 0.001000 ms
+x : 9782.000000 , square root : 98.903994, error margin : -0.000000
+time : 0.001000 ms
+x : 9886.000000 , square root : 99.428366, error margin : 0.000000
+time : 0.001100 ms
+x : 9991.000000 , square root : 99.954990, error margin : 0.000000
+time : 0.001100 ms
+x : 10089.000000 , square root : 100.444014, error margin : 0.000000
+time : 0.001100 ms
+x : 10196.000000 , square root : 100.975244, error margin : 0.000000
+time : 0.001100 ms
+x : 10291.000000 , square root : 101.444566, error margin : 0.000000
+time : 0.001100 ms
+x : 10396.000000 , square root : 101.960777, error margin : -0.000000
+time : 0.001100 ms
+x : 10503.000000 , square root : 102.484145, error margin : 0.000000
+time : 0.001100 ms
+x : 10608.000000 , square root : 102.995146, error margin : 0.000000
+time : 0.001200 ms
+x : 10716.000000 , square root : 103.518114, error margin : -0.000000
+time : 0.001000 ms
+x : 10817.000000 , square root : 104.004808, error margin : 0.000000
+time : 0.001100 ms
+x : 10925.000000 , square root : 104.522725, error margin : -0.000000
+time : 0.001100 ms
+x : 11029.000000 , square root : 105.019046, error margin : 0.000000
+time : 0.001100 ms
+x : 11130.000000 , square root : 105.498815, error margin : 0.000000
+time : 0.001100 ms
+x : 11235.000000 , square root : 105.995283, error margin : 0.000000
+time : 0.001000 ms
+x : 11329.000000 , square root : 106.437775, error margin : 0.000000
+time : 0.001100 ms
+x : 11437.000000 , square root : 106.943911, error margin : -0.000000
+time : 0.001100 ms
+x : 11548.000000 , square root : 107.461621, error margin : 0.000000
+time : 0.001100 ms
+x : 11656.000000 , square root : 107.962957, error margin : 0.000000
+time : 0.001100 ms
+x : 11761.000000 , square root : 108.448144, error margin : 0.000000
+time : 0.001100 ms
+x : 11865.000000 , square root : 108.926581, error margin : -0.000000
+time : 0.001100 ms
+x : 11973.000000 , square root : 109.421205, error margin : 0.000000
+time : 0.001100 ms
+x : 12077.000000 , square root : 109.895405, error margin : -0.000000
+time : 0.001100 ms
+x : 12188.000000 , square root : 110.399275, error margin : 0.000000
+time : 0.001100 ms
+x : 12877.000000 , square root : 113.476870, error margin : 0.000000
+time : 0.001200 ms
+x : 12998.000000 , square root : 114.008772, error margin : 0.000000
+time : 0.001100 ms
+x : 13103.000000 , square root : 114.468336, error margin : 0.000000
+time : 0.001100 ms
+x : 13210.000000 , square root : 114.934764, error margin : -0.000000
+time : 0.001100 ms
+x : 13321.000000 , square root : 115.416637, error margin : 0.000000
+time : 0.001100 ms
+x : 13426.000000 , square root : 115.870618, error margin : -0.000000
+time : 0.001100 ms
+x : 13537.000000 , square root : 116.348614, error margin : 0.000000
+time : 0.001100 ms
+x : 13645.000000 , square root : 116.811814, error margin : -0.000000
+time : 0.001100 ms
+x : 13753.000000 , square root : 117.273185, error margin : 0.000000
+time : 0.001100 ms
+x : 13857.000000 , square root : 117.715759, error margin : -0.000000
+time : 0.001100 ms
+x : 13965.000000 , square root : 118.173601, error margin : 0.000000
+time : 0.001100 ms
+x : 14069.000000 , square root : 118.612815, error margin : -0.000000
+time : 0.001100 ms
+x : 14177.000000 , square root : 119.067208, error margin : 0.000000
+time : 0.001100 ms
+x : 14288.000000 , square root : 119.532422, error margin : -0.000000
+time : 0.001100 ms
+x : 14393.000000 , square root : 119.970830, error margin : -0.000000
+time : 0.001100 ms
+x : 14500.000000 , square root : 120.415946, error margin : 0.000000
+time : 0.001200 ms
+x : 14611.000000 , square root : 120.875969, error margin : -0.000000
+time : 0.001100 ms
+x : 14719.000000 , square root : 121.321886, error margin : 0.000000
+time : 0.001200 ms
+x : 14827.000000 , square root : 121.766169, error margin : -0.000000
+time : 0.001100 ms
+x : 14931.000000 , square root : 122.192471, error margin : 0.000000
+time : 0.001200 ms
+x : 15042.000000 , square root : 122.645832, error margin : -0.000000
+time : 0.001100 ms
+x : 15150.000000 , square root : 123.085336, error margin : 0.000000
+time : 0.001100 ms
+x : 15261.000000 , square root : 123.535420, error margin : -0.000000
+time : 0.001100 ms
+x : 15366.000000 , square root : 123.959671, error margin : 0.000000
+time : 0.001100 ms
+x : 15473.000000 , square root : 124.390514, error margin : 0.000000
+time : 0.001200 ms
+x : 15585.000000 , square root : 124.839897, error margin : -0.000000
+time : 0.001100 ms
+x : 15692.000000 , square root : 125.267713, error margin : 0.000000
+time : 0.001200 ms
+x : 15803.000000 , square root : 125.709984, error margin : -0.000000
+time : 0.001200 ms
+x : 15911.000000 , square root : 126.138812, error margin : 0.000000
+time : 0.001200 ms
+x : 16022.000000 , square root : 126.578039, error margin : -0.000000
+time : 0.001100 ms
+x : 16127.000000 , square root : 126.992126, error margin : 0.000000
+time : 0.001200 ms
+x : 16228.000000 , square root : 127.389168, error margin : 0.000000
+time : 0.001200 ms
+x : 16336.000000 , square root : 127.812362, error margin : -0.000000
+time : 0.001200 ms
+x : 16447.000000 , square root : 128.245858, error margin : 0.000000
+time : 0.001100 ms
+x : 16554.000000 , square root : 128.662349, error margin : -0.000000
+time : 0.001200 ms
+x : 16662.000000 , square root : 129.081370, error margin : 0.000000
+time : 0.001200 ms
+x : 16773.000000 , square root : 129.510617, error margin : -0.000000
+time : 0.001200 ms
+x : 16881.000000 , square root : 129.926903, error margin : -0.000000
+time : 0.001100 ms
+x : 16992.000000 , square root : 130.353366, error margin : 0.000000
+time : 0.001200 ms
+x : 17103.000000 , square root : 130.778439, error margin : -0.000000
+time : 0.001100 ms
+x : 17211.000000 , square root : 131.190701, error margin : 0.000000
+time : 0.001200 ms
+x : 17319.000000 , square root : 131.601672, error margin : -0.000000
+time : 0.001200 ms
+x : 17426.000000 , square root : 132.007576, error margin : 0.000000
+time : 0.001200 ms
+x : 17531.000000 , square root : 132.404683, error margin : 0.000000
+time : 0.001100 ms
+x : 17642.000000 , square root : 132.823191, error margin : -0.000000
+time : 0.001200 ms
+x : 17750.000000 , square root : 133.229126, error margin : 0.000000
+time : 0.001200 ms
+x : 17861.000000 , square root : 133.645052, error margin : -0.000000
+time : 0.001300 ms
+x : 18491.000000 , square root : 135.981616, error margin : 0.000000
+time : 0.001300 ms
+x : 18608.000000 , square root : 136.411143, error margin : 0.000000
+time : 0.001200 ms
+x : 18719.000000 , square root : 136.817397, error margin : -0.000000
+time : 0.001100 ms
+x : 18827.000000 , square root : 137.211516, error margin : 0.000000
+time : 0.001200 ms
+x : 18942.000000 , square root : 137.629939, error margin : -0.000000
+time : 0.001200 ms
+x : 19053.000000 , square root : 138.032605, error margin : -0.000000
+time : 0.001200 ms
+x : 19167.000000 , square root : 138.444935, error margin : 0.000000
+time : 0.001200 ms
+x : 19278.000000 , square root : 138.845238, error margin : -0.000000
+time : 0.001200 ms
+x : 19389.000000 , square root : 139.244389, error margin : 0.000000
+time : 0.001200 ms
+x : 19497.000000 , square root : 139.631658, error margin : -0.000000
+time : 0.001200 ms
+x : 19608.000000 , square root : 140.028569, error margin : -0.000000
+time : 0.001400 ms
+x : 19725.000000 , square root : 140.445719, error margin : 0.000000
+time : 0.001200 ms
+x : 19833.000000 , square root : 140.829684, error margin : -0.000000
+time : 0.001200 ms
+x : 19944.000000 , square root : 141.223228, error margin : 0.000000
+time : 0.001200 ms
+x : 20055.000000 , square root : 141.615677, error margin : -0.000000
+time : 0.001300 ms
+x : 20166.000000 , square root : 142.007042, error margin : -0.000000
+time : 0.001200 ms
+x : 20277.000000 , square root : 142.397331, error margin : 0.000000
+time : 0.001200 ms
+x : 20388.000000 , square root : 142.786554, error margin : -0.000000
+time : 0.001200 ms
+x : 20499.000000 , square root : 143.174718, error margin : 0.000000
+time : 0.001200 ms
+x : 20613.000000 , square root : 143.572281, error margin : -0.000000
+time : 0.001200 ms
+x : 20721.000000 , square root : 143.947907, error margin : 0.000000
+time : 0.001300 ms
+x : 20832.000000 , square root : 144.332948, error margin : 0.000000
+time : 0.001200 ms
+x : 20943.000000 , square root : 144.716965, error margin : -0.000000
+time : 0.001200 ms
+x : 21051.000000 , square root : 145.089627, error margin : 0.000000
+time : 0.001200 ms
+x : 21162.000000 , square root : 145.471647, error margin : 0.000000
+time : 0.001200 ms
+x : 21270.000000 , square root : 145.842381, error margin : -0.000000
+time : 0.001300 ms
+x : 21384.000000 , square root : 146.232691, error margin : 0.000000
+time : 0.001300 ms
+x : 21495.000000 , square root : 146.611732, error margin : -0.000000
+time : 0.001300 ms
+x : 21606.000000 , square root : 146.989796, error margin : -0.000000
+time : 0.001200 ms
+x : 21717.000000 , square root : 147.366889, error margin : 0.000000
+time : 0.001300 ms
+x : 21828.000000 , square root : 147.743020, error margin : -0.000000
+time : 0.001200 ms
+x : 21939.000000 , square root : 148.118196, error margin : 0.000000
+time : 0.001200 ms
+x : 22050.000000 , square root : 148.492424, error margin : 0.000000
+time : 0.001200 ms
+x : 22158.000000 , square root : 148.855635, error margin : -0.000000
+time : 0.001300 ms
+x : 22269.000000 , square root : 149.228013, error margin : 0.000000
+time : 0.001300 ms
+x : 22380.000000 , square root : 149.599465, error margin : -0.000000
+time : 0.001200 ms
+x : 22491.000000 , square root : 149.969997, error margin : 0.000000
+time : 0.001200 ms
+x : 22596.000000 , square root : 150.319659, error margin : 0.000000
+time : 0.001200 ms
+x : 22707.000000 , square root : 150.688420, error margin : -0.000000
+time : 0.001200 ms
+x : 22818.000000 , square root : 151.056281, error margin : 0.000000
+time : 0.001300 ms
+x : 22922.000000 , square root : 151.400132, error margin : 0.000000
+time : 0.001200 ms
+x : 23033.000000 , square root : 151.766268, error margin : -0.000000
+time : 0.001200 ms
+x : 23144.000000 , square root : 152.131522, error margin : 0.000000
+time : 0.001200 ms
+x : 23255.000000 , square root : 152.495902, error margin : 0.000000
+time : 0.001200 ms
+x : 23363.000000 , square root : 152.849599, error margin : -0.000000
+time : 0.001300 ms
+x : 23477.000000 , square root : 153.222061, error margin : 0.000000
+time : 0.001200 ms
+x : 24019.000000 , square root : 154.980644, error margin : 0.000000
+time : 0.001300 ms
+x : 24127.000000 , square root : 155.328684, error margin : 0.000000
+time : 0.001300 ms
+x : 24242.000000 , square root : 155.698426, error margin : -0.000000
+time : 0.001300 ms
+x : 24353.000000 , square root : 156.054478, error margin : 0.000000
+time : 0.001200 ms
+x : 24464.000000 , square root : 156.409718, error margin : 0.000000
+time : 0.001300 ms
+x : 24575.000000 , square root : 156.764154, error margin : -0.000000
+time : 0.001300 ms
+x : 24686.000000 , square root : 157.117790, error margin : 0.000000
+time : 0.001200 ms
+x : 24797.000000 , square root : 157.470632, error margin : 0.000000
+time : 0.001300 ms
+x : 24908.000000 , square root : 157.822685, error margin : -0.000000
+time : 0.001300 ms
+x : 25022.000000 , square root : 158.183438, error margin : 0.000000
+time : 0.001200 ms
+x : 25130.000000 , square root : 158.524446, error margin : -0.000000
+time : 0.001300 ms
+x : 25238.000000 , square root : 158.864722, error margin : -0.000000
+time : 0.001300 ms
+x : 25345.000000 , square root : 159.201131, error margin : 0.000000
+time : 0.001300 ms
+x : 25456.000000 , square root : 159.549365, error margin : -0.000000
+time : 0.001300 ms
+x : 25564.000000 , square root : 159.887460, error margin : -0.000000
+time : 0.001300 ms
+x : 25675.000000 , square root : 160.234204, error margin : 0.000000
+time : 0.001300 ms
+x : 25786.000000 , square root : 160.580198, error margin : -0.000000
+time : 0.001300 ms
+x : 25894.000000 , square root : 160.916127, error margin : -0.000000
+time : 0.001300 ms
+x : 26005.000000 , square root : 161.260659, error margin : 0.000000
+time : 0.001300 ms
+x : 26116.000000 , square root : 161.604455, error margin : -0.000000
+time : 0.001300 ms
+x : 26224.000000 , square root : 161.938260, error margin : -0.000000
+time : 0.001300 ms
+x : 26335.000000 , square root : 162.280621, error margin : 0.000000
+time : 0.001300 ms
+x : 26443.000000 , square root : 162.613038, error margin : -0.000000
+time : 0.001300 ms
+x : 26554.000000 , square root : 162.953981, error margin : 0.000000
+time : 0.001200 ms
+x : 26661.000000 , square root : 163.281965, error margin : 0.000000
+time : 0.001300 ms
+x : 26769.000000 , square root : 163.612347, error margin : -0.000000
+time : 0.001300 ms
+x : 26877.000000 , square root : 163.942063, error margin : 0.000000
+time : 0.001300 ms
+x : 26981.000000 , square root : 164.258942, error margin : 0.000000
+time : 0.001400 ms
+x : 27092.000000 , square root : 164.596476, error margin : -0.000000
+time : 0.001300 ms
+x : 27203.000000 , square root : 164.933320, error margin : 0.000000
+time : 0.001300 ms
+x : 27305.000000 , square root : 165.242246, error margin : 0.000000
+time : 0.001400 ms
+x : 27416.000000 , square root : 165.577776, error margin : -0.000000
+time : 0.001300 ms
+x : 27523.000000 , square root : 165.900573, error margin : -0.000000
+time : 0.001300 ms
+x : 27634.000000 , square root : 166.234774, error margin : 0.000000
+time : 0.001300 ms
+x : 27746.000000 , square root : 166.571306, error margin : -0.000000
+time : 0.001300 ms
+x : 27853.000000 , square root : 166.892181, error margin : 0.000000
+time : 0.001300 ms
+x : 27958.000000 , square root : 167.206459, error margin : 0.000000
+time : 0.001300 ms
+x : 28066.000000 , square root : 167.529102, error margin : -0.000000
+time : 0.001300 ms
+x : 28177.000000 , square root : 167.860061, error margin : -0.000000
+time : 0.001300 ms
+x : 28284.000000 , square root : 168.178477, error margin : 0.000000
+time : 0.001400 ms
+x : 28399.000000 , square root : 168.520028, error margin : -0.000000
+time : 0.001300 ms
+x : 28506.000000 , square root : 168.837200, error margin : -0.000000
+time : 0.001300 ms
+x : 28617.000000 , square root : 169.165599, error margin : 0.000000
+time : 0.001500 ms
+x : 28735.000000 , square root : 169.514011, error margin : -0.000000
+time : 0.001300 ms
+x : 28846.000000 , square root : 169.841102, error margin : -0.000000
+time : 0.001400 ms
+x : 28960.000000 , square root : 170.176379, error margin : 0.000000
+time : 0.001400 ms
+x : 29499.000000 , square root : 171.752729, error margin : -0.000000
+time : 0.001400 ms
+x : 29613.000000 , square root : 172.084282, error margin : -0.000000
+time : 0.001400 ms
+x : 29728.000000 , square root : 172.418096, error margin : 0.000000
+time : 0.001400 ms
+x : 29839.000000 , square root : 172.739689, error margin : -0.000000
+time : 0.001400 ms
+x : 29950.000000 , square root : 173.060683, error margin : 0.000000
+time : 0.001400 ms
+x : 30064.000000 , square root : 173.389734, error margin : 0.000000
+time : 0.001300 ms
+x : 30178.000000 , square root : 173.718163, error margin : -0.000000
+time : 0.001400 ms
+x : 30293.000000 , square root : 174.048844, error margin : 0.000000
+time : 0.001300 ms
+x : 30397.000000 , square root : 174.347354, error margin : 0.000000
+time : 0.001300 ms
+x : 30508.000000 , square root : 174.665394, error margin : -0.000000
+time : 0.001400 ms
+x : 30622.000000 , square root : 174.991428, error margin : 0.000000
+time : 0.001400 ms
+x : 30737.000000 , square root : 175.319708, error margin : 0.000000
+time : 0.001400 ms
+x : 30848.000000 , square root : 175.635987, error margin : -0.000000
+time : 0.001400 ms
+x : 30959.000000 , square root : 175.951698, error margin : 0.000000
+time : 0.001400 ms
+x : 31067.000000 , square root : 176.258333, error margin : 0.000000
+time : 0.001300 ms
+x : 31174.000000 , square root : 176.561604, error margin : -0.000000
+time : 0.001400 ms
+x : 31289.000000 , square root : 176.886970, error margin : -0.000000
+time : 0.001400 ms
+x : 31406.000000 , square root : 177.217381, error margin : 0.000000
+time : 0.001300 ms
+x : 31514.000000 , square root : 177.521830, error margin : -0.000000
+time : 0.001400 ms
+x : 31628.000000 , square root : 177.842627, error margin : -0.000000
+time : 0.001300 ms
+x : 31739.000000 , square root : 178.154427, error margin : 0.000000
+time : 0.001400 ms
+x : 31854.000000 , square root : 178.476889, error margin : 0.000000
+time : 0.001400 ms
+x : 31968.000000 , square root : 178.795973, error margin : -0.000000
+time : 0.001300 ms
+x : 32079.000000 , square root : 179.106114, error margin : 0.000000
+time : 0.001400 ms
+x : 32193.000000 , square root : 179.424079, error margin : 0.000000
+time : 0.001300 ms
+x : 32304.000000 , square root : 179.733136, error margin : -0.000000
+time : 0.001300 ms
+x : 32415.000000 , square root : 180.041662, error margin : 0.000000
+time : 0.001300 ms
+x : 32520.000000 , square root : 180.333025, error margin : 0.000000
+time : 0.001300 ms
+x : 32628.000000 , square root : 180.632223, error margin : -0.000000
+time : 0.001400 ms
+x : 32739.000000 , square root : 180.939216, error margin : 0.000000
+time : 0.001400 ms
+x : 85.000000 , square root : 9.219544, error margin : 0.000001
+time : 0.000700 ms
+x : 852.000000 , square root : 29.189039, error margin : 0.000000
+time : 0.000800 ms
+x : 3599.000000 , square root : 59.991666, error margin : 0.000000
+time : 0.001100 ms
+x : 3710.000000 , square root : 60.909769, error margin : -0.000000
+time : 0.000900 ms
+x : 3814.000000 , square root : 61.757591, error margin : -0.000000
+time : 0.000900 ms
+x : 3912.000000 , square root : 62.545983, error margin : -0.000000
+time : 0.000900 ms
+x : 4013.000000 , square root : 63.348244, error margin : 0.000000
+time : 0.000900 ms
+x : 4115.000000 , square root : 64.148266, error margin : 0.000000
+time : 0.001000 ms
+x : 4216.000000 , square root : 64.930732, error margin : -0.000000
+time : 0.000900 ms
+x : 4314.000000 , square root : 65.681047, error margin : -0.000000
+time : 0.000900 ms
+x : 4412.000000 , square root : 66.422888, error margin : 0.000000
+time : 0.001000 ms
+x : 4513.000000 , square root : 67.178866, error margin : 0.000000
+time : 0.001000 ms
+x : 4611.000000 , square root : 67.904344, error margin : -0.000000
+time : 0.000900 ms
+x : 4709.000000 , square root : 68.622154, error margin : -0.000000
+time : 0.001000 ms
+x : 4807.000000 , square root : 69.332532, error margin : 0.000000
+time : 0.000900 ms
+x : 4905.000000 , square root : 70.035705, error margin : 0.000000
+time : 0.001000 ms
+x : 5006.000000 , square root : 70.753092, error margin : -0.000000
+time : 0.001100 ms
+x : 6603.000000 , square root : 81.258846, error margin : 0.000000
+time : 0.001200 ms
+x : 6714.000000 , square root : 81.939002, error margin : -0.000000
+time : 0.001000 ms
+x : 6819.000000 , square root : 82.577237, error margin : -0.000000
+time : 0.001000 ms
+x : 6923.000000 , square root : 83.204567, error margin : 0.000000
+time : 0.001000 ms
+x : 7021.000000 , square root : 83.791408, error margin : -0.000000
+time : 0.001000 ms
+x : 7119.000000 , square root : 84.374167, error margin : 0.000000
+time : 0.001000 ms
+x : 7217.000000 , square root : 84.952928, error margin : -0.000000
+time : 0.001100 ms
+x : 7321.000000 , square root : 85.562842, error margin : -0.000000
+time : 0.001100 ms
+x : 7426.000000 , square root : 86.174242, error margin : 0.000000
+time : 0.001000 ms
+x : 7524.000000 , square root : 86.740994, error margin : -0.000000
+time : 0.001100 ms
+x : 7628.000000 , square root : 87.338422, error margin : 0.000000
+time : 0.001000 ms
+x : 7726.000000 , square root : 87.897668, error margin : -0.000000
+time : 0.001000 ms
+x : 7824.000000 , square root : 88.453378, error margin : 0.000000
+time : 0.001100 ms
+x : 7926.000000 , square root : 89.028085, error margin : -0.000000
+time : 0.001000 ms
+x : 8027.000000 , square root : 89.593527, error margin : -0.000000
+time : 0.001000 ms
+x : 8128.000000 , square root : 90.155421, error margin : 0.000000
+time : 0.001100 ms
+x : 8233.000000 , square root : 90.735880, error margin : -0.000000
+time : 0.001000 ms
+x : 8334.000000 , square root : 91.290744, error margin : 0.000000
+time : 0.001000 ms
+x : 8432.000000 , square root : 91.825922, error margin : -0.000000
+time : 0.001100 ms
+x : 8536.000000 , square root : 92.390476, error margin : 0.000000
+time : 0.001000 ms
+x : 8637.000000 , square root : 92.935461, error margin : -0.000000
+time : 0.001000 ms
+x : 8742.000000 , square root : 93.498663, error margin : 0.000000
+time : 0.001100 ms
+x : 8846.000000 , square root : 94.053176, error margin : 0.000000
+time : 0.001000 ms
+x : 8944.000000 , square root : 94.572723, error margin : -0.000000
+time : 0.001000 ms
+x : 9046.000000 , square root : 95.110462, error margin : 0.000000
+time : 0.001000 ms
+x : 9147.000000 , square root : 95.639950, error margin : -0.000000
+time : 0.001000 ms
+x : 9251.000000 , square root : 96.182119, error margin : 0.000000
+time : 0.001000 ms
+x : 9353.000000 , square root : 96.710909, error margin : -0.000000
+time : 0.001000 ms
+x : 9454.000000 , square root : 97.231682, error margin : 0.000000
+time : 0.001100 ms
+x : 9558.000000 , square root : 97.765024, error margin : -0.000000
+time : 0.001100 ms
+x : 9663.000000 , square root : 98.300560, error margin : 0.000000
+time : 0.001100 ms
+x : 9771.000000 , square root : 98.848369, error margin : -0.000000
+time : 0.001100 ms
+x : 9872.000000 , square root : 99.357939, error margin : 0.000000
+time : 0.001100 ms
+x : 9976.000000 , square root : 99.879928, error margin : -0.000000
+time : 0.001100 ms
+x : 10078.000000 , square root : 100.389242, error margin : 0.000000
+time : 0.001100 ms
+x : 10179.000000 , square root : 100.891030, error margin : -0.000000
+time : 0.001100 ms
+x : 10283.000000 , square root : 101.405128, error margin : 0.000000
+time : 0.001000 ms
+x : 10381.000000 , square root : 101.887193, error margin : -0.000000
+time : 0.001100 ms
+x : 10489.000000 , square root : 102.415819, error margin : 0.000000
+time : 0.001000 ms
+x : 10594.000000 , square root : 102.927159, error margin : -0.000000
+time : 0.001200 ms
+x : 10705.000000 , square root : 103.464970, error margin : 0.000000
+time : 0.001000 ms
+x : 10809.000000 , square root : 103.966341, error margin : -0.000000
+time : 0.001100 ms
+x : 10917.000000 , square root : 104.484449, error margin : 0.000000
+time : 0.001100 ms
+x : 12282.000000 , square root : 110.824185, error margin : -0.000000
+time : 0.003500 ms
+x : 12625.000000 , square root : 112.361025, error margin : 0.000000
+time : 0.002200 ms
+x : 12791.000000 , square root : 113.097303, error margin : 0.000000
+time : 0.001300 ms
+x : 12932.000000 , square root : 113.718952, error margin : -0.000000
+time : 0.001300 ms
+x : 15636.000000 , square root : 125.043992, error margin : 0.000000
+time : 0.001300 ms
+x : 15773.000000 , square root : 125.590605, error margin : -0.000000
+time : 0.001400 ms
+x : 15894.000000 , square root : 126.071408, error margin : 0.000000
+time : 0.001300 ms
+x : 16008.000000 , square root : 126.522725, error margin : -0.000000
+time : 0.001200 ms
+x : 16122.000000 , square root : 126.972438, error margin : -0.000000
+time : 0.001100 ms
+x : 16236.000000 , square root : 127.420563, error margin : 0.000000
+time : 0.001100 ms
+x : 16344.000000 , square root : 127.843655, error margin : -0.000000
+time : 0.001100 ms
+x : 16452.000000 , square root : 128.265350, error margin : 0.000000
+time : 0.001200 ms
+x : 16563.000000 , square root : 128.697319, error margin : -0.000000
+time : 0.001200 ms
+x : 16674.000000 , square root : 129.127844, error margin : 0.000000
+time : 0.001200 ms
+x : 16788.000000 , square root : 129.568515, error margin : -0.000000
+time : 0.001100 ms
+x : 16893.000000 , square root : 129.973074, error margin : 0.000000
+time : 0.001100 ms
+x : 17001.000000 , square root : 130.387883, error margin : 0.000000
+time : 0.001200 ms
+x : 17108.000000 , square root : 130.797553, error margin : -0.000000
+time : 0.001200 ms
+x : 17219.000000 , square root : 131.221187, error margin : 0.000000
+time : 0.001200 ms
+x : 17327.000000 , square root : 131.632063, error margin : -0.000000
+time : 0.001100 ms
+x : 17435.000000 , square root : 132.041660, error margin : 0.000000
+time : 0.001100 ms
+x : 17546.000000 , square root : 132.461315, error margin : 0.000000
+time : 0.001200 ms
+x : 17654.000000 , square root : 132.868356, error margin : -0.000000
+time : 0.001100 ms
+x : 17758.000000 , square root : 133.259146, error margin : 0.000000
+time : 0.001200 ms
+x : 17866.000000 , square root : 133.663757, error margin : -0.000000
+time : 0.001200 ms
+x : 17974.000000 , square root : 134.067147, error margin : 0.000000
+time : 0.001100 ms
+x : 18075.000000 , square root : 134.443297, error margin : 0.000000
+time : 0.001200 ms
+x : 18186.000000 , square root : 134.855478, error margin : -0.000000
+time : 0.001200 ms
+x : 18300.000000 , square root : 135.277493, error margin : 0.000000
+time : 0.001200 ms
+x : 18405.000000 , square root : 135.665029, error margin : -0.000000
+time : 0.001200 ms
+x : 18513.000000 , square root : 136.062486, error margin : -0.000000
+time : 0.001200 ms
+x : 18620.000000 , square root : 136.455121, error margin : 0.000000
+time : 0.001200 ms
+x : 18725.000000 , square root : 136.839322, error margin : -0.000000
+time : 0.001200 ms
+x : 18833.000000 , square root : 137.233378, error margin : 0.000000
+time : 0.001100 ms
+x : 18940.000000 , square root : 137.622673, error margin : -0.000000
+time : 0.001200 ms
+x : 19048.000000 , square root : 138.014492, error margin : -0.000000
+time : 0.001200 ms
+x : 19156.000000 , square root : 138.405202, error margin : 0.000000
+time : 0.001200 ms
+x : 19260.000000 , square root : 138.780402, error margin : -0.000000
+time : 0.001200 ms
+x : 19368.000000 , square root : 139.168962, error margin : 0.000000
+time : 0.001200 ms
+x : 19473.000000 , square root : 139.545691, error margin : -0.000000
+time : 0.001200 ms
+x : 19584.000000 , square root : 139.942845, error margin : -0.000000
+time : 0.001200 ms
+x : 19691.000000 , square root : 140.324624, error margin : 0.000000
+time : 0.001200 ms
+x : 19799.000000 , square root : 140.708919, error margin : -0.000000
+time : 0.001300 ms
+x : 19910.000000 , square root : 141.102799, error margin : 0.000000
+time : 0.001300 ms
+x : 20028.000000 , square root : 141.520317, error margin : -0.000000
+time : 0.001200 ms
+x : 20139.000000 , square root : 141.911945, error margin : -0.000000
+time : 0.001200 ms
+x : 20250.000000 , square root : 142.302495, error margin : 0.000000
+time : 0.001200 ms
+x : 20364.000000 , square root : 142.702488, error margin : -0.000000
+time : 0.001200 ms
+x : 20472.000000 , square root : 143.080397, error margin : 0.000000
+time : 0.001200 ms
+x : 20583.000000 , square root : 143.467766, error margin : 0.000000
+time : 0.001300 ms
+x : 22199.000000 , square root : 148.993288, error margin : 0.000000
+time : 0.001500 ms
+x : 22320.000000 , square root : 149.398795, error margin : 0.000000
+time : 0.001300 ms
+x : 22435.000000 , square root : 149.783177, error margin : -0.000000
+time : 0.001400 ms
+x : 22549.000000 , square root : 150.163245, error margin : 0.000000
+time : 0.001300 ms
+x : 22666.000000 , square root : 150.552316, error margin : -0.000000
+time : 0.001300 ms
+x : 22777.000000 , square root : 150.920509, error margin : 0.000000
+time : 0.001200 ms
+x : 22882.000000 , square root : 151.267974, error margin : 0.000000
+time : 0.001200 ms
+x : 22990.000000 , square root : 151.624536, error margin : -0.000000
+time : 0.001200 ms
+x : 23101.000000 , square root : 151.990131, error margin : 0.000000
+time : 0.001200 ms
+x : 23212.000000 , square root : 152.354849, error margin : 0.000000
+time : 0.001300 ms
+x : 23323.000000 , square root : 152.718696, error margin : -0.000000
+time : 0.001200 ms
+x : 23431.000000 , square root : 153.071879, error margin : -0.000000
+time : 0.001300 ms
+x : 23545.000000 , square root : 153.443801, error margin : 0.000000
+time : 0.001200 ms
+x : 23649.000000 , square root : 153.782314, error margin : -0.000000
+time : 0.001300 ms
+x : 23757.000000 , square root : 154.133059, error margin : 0.000000
+time : 0.001300 ms
+x : 23871.000000 , square root : 154.502427, error margin : -0.000000
+time : 0.001300 ms
+x : 23986.000000 , square root : 154.874142, error margin : -0.000000
+time : 0.001200 ms
+x : 24103.000000 , square root : 155.251409, error margin : 0.000000
+time : 0.001300 ms
+x : 24214.000000 , square root : 155.608483, error margin : -0.000000
+time : 0.001200 ms
+x : 24329.000000 , square root : 155.977562, error margin : -0.000000
+time : 0.001300 ms
+x : 24440.000000 , square root : 156.332978, error margin : 0.000000
+time : 0.001300 ms
+x : 24554.000000 , square root : 156.697160, error margin : -0.000000
+time : 0.001200 ms
+x : 24665.000000 , square root : 157.050947, error margin : 0.000000
+time : 0.001200 ms
+x : 24769.000000 , square root : 157.381702, error margin : 0.000000
+time : 0.001300 ms
+x : 24884.000000 , square root : 157.746632, error margin : -0.000000
+time : 0.001300 ms
+x : 24995.000000 , square root : 158.098071, error margin : 0.000000
+time : 0.001300 ms
+x : 25112.000000 , square root : 158.467662, error margin : 0.000000
+time : 0.001300 ms
+x : 25227.000000 , square root : 158.830098, error margin : -0.000000
+time : 0.001300 ms
+x : 25341.000000 , square root : 159.188567, error margin : 0.000000
+time : 0.001300 ms
+x : 25455.000000 , square root : 159.546232, error margin : -0.000000
+time : 0.001300 ms
+x : 25569.000000 , square root : 159.903096, error margin : 0.000000
+time : 0.001300 ms
+x : 25684.000000 , square root : 160.262285, error margin : 0.000000
+time : 0.001300 ms
+x : 25798.000000 , square root : 160.617558, error margin : -0.000000
+time : 0.001200 ms
+x : 25909.000000 , square root : 160.962729, error margin : 0.000000
+time : 0.001200 ms
+x : 26023.000000 , square root : 161.316459, error margin : 0.000000
+time : 0.001300 ms
+x : 26138.000000 , square root : 161.672508, error margin : -0.000000
+time : 0.001200 ms
+x : 26249.000000 , square root : 162.015431, error margin : -0.000000
+time : 0.001300 ms
+x : 26363.000000 , square root : 162.366869, error margin : 0.000000
+time : 0.001300 ms
+x : 26477.000000 , square root : 162.717547, error margin : -0.000000
+time : 0.001400 ms
+x : 26595.000000 , square root : 163.079735, error margin : 0.000000
+time : 0.001300 ms
+x : 26709.000000 , square root : 163.428884, error margin : 0.000000
+time : 0.001300 ms
+x : 26820.000000 , square root : 163.768129, error margin : -0.000000
+time : 0.001300 ms
+x : 26934.000000 , square root : 164.115813, error margin : -0.000000
+time : 0.001300 ms
+x : 27046.000000 , square root : 164.456681, error margin : 0.000000
+time : 0.001300 ms
+x : 27160.000000 , square root : 164.802913, error margin : -0.000000
+time : 0.001300 ms
+x : 27277.000000 , square root : 165.157501, error margin : 0.000000
+time : 0.001300 ms
+x : 27388.000000 , square root : 165.493202, error margin : 0.000000
+time : 0.001300 ms
+x : 28714.000000 , square root : 169.452058, error margin : 0.000000
+time : 0.001400 ms
+x : 28842.000000 , square root : 169.829326, error margin : -0.000000
+time : 0.001400 ms
+x : 28966.000000 , square root : 170.194007, error margin : 0.000000
+time : 0.001300 ms
+x : 29083.000000 , square root : 170.537386, error margin : -0.000000
+time : 0.001300 ms
+x : 29198.000000 , square root : 170.874223, error margin : -0.000000
+time : 0.001300 ms
+x : 29312.000000 , square root : 171.207476, error margin : 0.000000
+time : 0.001400 ms
+x : 29429.000000 , square root : 171.548827, error margin : -0.000000
+time : 0.001300 ms
+x : 29544.000000 , square root : 171.883682, error margin : -0.000000
+time : 0.001300 ms
+x : 29658.000000 , square root : 172.214982, error margin : 0.000000
+time : 0.001300 ms
+x : 29772.000000 , square root : 172.545646, error margin : -0.000000
+time : 0.001300 ms
+x : 29890.000000 , square root : 172.887246, error margin : -0.000000
+time : 0.001300 ms
+x : 30007.000000 , square root : 173.225287, error margin : 0.000000
+time : 0.001300 ms
+x : 30118.000000 , square root : 173.545383, error margin : -0.000000
+time : 0.001400 ms
+x : 30236.000000 , square root : 173.885019, error margin : 0.000000
+time : 0.001300 ms
+x : 30344.000000 , square root : 174.195293, error margin : 0.000000
+time : 0.001400 ms
+x : 30458.000000 , square root : 174.522205, error margin : -0.000000
+time : 0.001300 ms
+x : 30572.000000 , square root : 174.848506, error margin : -0.000000
+time : 0.001300 ms
+x : 30690.000000 , square root : 175.185616, error margin : 0.000000
+time : 0.001400 ms
+x : 30807.000000 , square root : 175.519230, error margin : -0.000000
+time : 0.001300 ms
+x : 30922.000000 , square root : 175.846524, error margin : -0.000000
+time : 0.001400 ms
+x : 31036.000000 , square root : 176.170372, error margin : 0.000000
+time : 0.001400 ms
+x : 31154.000000 , square root : 176.504957, error margin : -0.000000
+time : 0.001400 ms
+x : 31274.000000 , square root : 176.844565, error margin : -0.000000
+time : 0.001300 ms
+x : 31385.000000 , square root : 177.158121, error margin : 0.000000
+time : 0.001400 ms
+x : 31503.000000 , square root : 177.490845, error margin : 0.000000
+time : 0.001300 ms
+x : 31617.000000 , square root : 177.811698, error margin : -0.000000
+time : 0.001300 ms
+x : 31732.000000 , square root : 178.134780, error margin : 0.000000
+time : 0.001400 ms
+x : 31846.000000 , square root : 178.454476, error margin : 0.000000
+time : 0.001400 ms
+x : 31963.000000 , square root : 178.781990, error margin : -0.000000
+time : 0.001300 ms
+x : 32078.000000 , square root : 179.103322, error margin : -0.000000
+time : 0.001400 ms
+x : 32195.000000 , square root : 179.429652, error margin : 0.000000
+time : 0.001300 ms
+x : 32310.000000 , square root : 179.749826, error margin : -0.000000
+time : 0.001300 ms
+x : 32421.000000 , square root : 180.058324, error margin : 0.000000
+time : 0.001400 ms
+x : 32532.000000 , square root : 180.366294, error margin : 0.000000
+time : 0.001300 ms
+x : 32646.000000 , square root : 180.682041, error margin : -0.000000
+time : 0.001400 ms
+x : 32760.000000 , square root : 180.997238, error margin : -0.000000
+time : 0.001400 ms
+x : 110.000000 , square root : 10.488086, error margin : 0.000053
+time : 0.000700 ms
+x : 231.000000 , square root : 15.198684, error margin : 0.000000
+time : 0.000800 ms
+x : 355.000000 , square root : 18.841444, error margin : -0.000000
+time : 0.000800 ms
+x : 459.000000 , square root : 21.424285, error margin : 0.000003
+time : 0.000800 ms
+x : 564.000000 , square root : 23.748684, error margin : -0.000000
+time : 0.000800 ms
+x : 662.000000 , square root : 25.729361, error margin : -0.000000
+time : 0.000800 ms
+x : 763.000000 , square root : 27.622455, error margin : -0.000001
+time : 0.000800 ms
+x : 864.000000 , square root : 29.393877, error margin : 0.000001
+time : 0.000800 ms
+x : 962.000000 , square root : 31.016125, error margin : 0.000000
+time : 0.000800 ms
+x : 1080.000000 , square root : 32.863353, error margin : -0.000000
+time : 0.000800 ms
+x : 2804.000000 , square root : 52.952809, error margin : -0.000000
+time : 0.001100 ms
+x : 2931.000000 , square root : 54.138711, error margin : 0.000000
+time : 0.000900 ms
+x : 3046.000000 , square root : 55.190579, error margin : 0.000000
+time : 0.000900 ms
+x : 3150.000000 , square root : 56.124861, error margin : 0.000000
+time : 0.000900 ms
+x : 3255.000000 , square root : 57.052607, error margin : 0.000000
+time : 0.000900 ms
+x : 3359.000000 , square root : 57.956881, error margin : -0.000000
+time : 0.000900 ms
+x : 3470.000000 , square root : 58.906706, error margin : -0.000000
+time : 0.000900 ms
+x : 3571.000000 , square root : 59.757845, error margin : -0.000000
+time : 0.000900 ms
+x : 3673.000000 , square root : 60.605280, error margin : -0.000000
+time : 0.000900 ms
+x : 3771.000000 , square root : 61.408468, error margin : 0.000000
+time : 0.001000 ms
+x : 3878.000000 , square root : 62.273590, error margin : 0.000000
+time : 0.000900 ms
+x : 3983.000000 , square root : 63.111013, error margin : 0.000000
+time : 0.000900 ms
+x : 4081.000000 , square root : 63.882705, error margin : -0.000000
+time : 0.000900 ms
+x : 4179.000000 , square root : 64.645185, error margin : -0.000000
+time : 0.001000 ms
+x : 4287.000000 , square root : 65.475186, error margin : 0.000000
+time : 0.001000 ms
+x : 4401.000000 , square root : 66.340033, error margin : 0.000000
+time : 0.000900 ms
+x : 4505.000000 , square root : 67.119297, error margin : 0.000000
+time : 0.000900 ms
+x : 4607.000000 , square root : 67.874885, error margin : -0.000000
+time : 0.000900 ms
+x : 4705.000000 , square root : 68.593003, error margin : -0.000000
+time : 0.000900 ms
+x : 4806.000000 , square root : 69.325320, error margin : 0.000000
+time : 0.001000 ms
+x : 4907.000000 , square root : 70.049982, error margin : -0.000000
+time : 0.000900 ms
+x : 5008.000000 , square root : 70.767224, error margin : -0.000000
+time : 0.001000 ms
+x : 5109.000000 , square root : 71.477269, error margin : 0.000000
+time : 0.000900 ms
+x : 5207.000000 , square root : 72.159545, error margin : 0.000000
+time : 0.001000 ms
+x : 5305.000000 , square root : 72.835431, error margin : -0.000000
+time : 0.001000 ms
+x : 5407.000000 , square root : 73.532306, error margin : -0.000000
+time : 0.001000 ms
+x : 5508.000000 , square root : 74.215901, error margin : 0.000000
+time : 0.000900 ms
+x : 5606.000000 , square root : 74.873226, error margin : -0.000000
+time : 0.000900 ms
+x : 5704.000000 , square root : 75.524830, error margin : -0.000000
+time : 0.001100 ms
+x : 5812.000000 , square root : 76.236474, error margin : 0.000000
+time : 0.001000 ms
+x : 5916.000000 , square root : 76.915538, error margin : -0.000000
+time : 0.001000 ms
+x : 6014.000000 , square root : 77.549984, error margin : -0.000000
+time : 0.001000 ms
+x : 6115.000000 , square root : 78.198465, error margin : 0.000000
+time : 0.001100 ms
+x : 6220.000000 , square root : 78.866977, error margin : -0.000000
+time : 0.000900 ms
+x : 6324.000000 , square root : 79.523581, error margin : -0.000000
+time : 0.000900 ms
+x : 6425.000000 , square root : 80.156098, error margin : 0.000000
+time : 0.001000 ms
+x : 6527.000000 , square root : 80.789851, error margin : -0.000000
+time : 0.001000 ms
+x : 6628.000000 , square root : 81.412530, error margin : 0.000000
+time : 0.001000 ms
+x : 6732.000000 , square root : 82.048766, error margin : 0.000000
+time : 0.001000 ms
+x : 6837.000000 , square root : 82.686154, error margin : -0.000000
+time : 0.001000 ms
+x : 6938.000000 , square root : 83.294658, error margin : 0.000000
+time : 0.001100 ms
+x : 7043.000000 , square root : 83.922583, error margin : -0.000000
+time : 0.001000 ms
+x : 7147.000000 , square root : 84.539931, error margin : -0.000000
+time : 0.001000 ms
+x : 7245.000000 , square root : 85.117566, error margin : 0.000000
+time : 0.001100 ms
+x : 7350.000000 , square root : 85.732141, error margin : -0.000000
+time : 0.001000 ms
+x : 7448.000000 , square root : 86.301796, error margin : 0.000000
+time : 0.001000 ms
+x : 7549.000000 , square root : 86.884981, error margin : -0.000000
+time : 0.001000 ms
+x : 8153.000000 , square root : 90.293964, error margin : 0.000000
+time : 0.001000 ms
+x : 8261.000000 , square root : 90.890043, error margin : -0.000000
+time : 0.001100 ms
+x : 8368.000000 , square root : 91.476773, error margin : 0.000000
+time : 0.001100 ms
+x : 8470.000000 , square root : 92.032603, error margin : 0.000000
+time : 0.001100 ms
+x : 8571.000000 , square root : 92.579695, error margin : -0.000000
+time : 0.001000 ms
+x : 8672.000000 , square root : 93.123574, error margin : 0.000000
+time : 0.001000 ms
+x : 8773.000000 , square root : 93.664294, error margin : -0.000000
+time : 0.001000 ms
+x : 8871.000000 , square root : 94.185986, error margin : 0.000000
+time : 0.001100 ms
+x : 8973.000000 , square root : 94.725920, error margin : -0.000000
+time : 0.001000 ms
+x : 9071.000000 , square root : 95.241798, error margin : 0.000000
+time : 0.001100 ms
+x : 9172.000000 , square root : 95.770559, error margin : -0.000000
+time : 0.001100 ms
+x : 9273.000000 , square root : 96.296417, error margin : 0.000000
+time : 0.001100 ms
+x : 9378.000000 , square root : 96.840074, error margin : -0.000000
+time : 0.001000 ms
+x : 9476.000000 , square root : 97.344748, error margin : 0.000000
+time : 0.001000 ms
+x : 9573.000000 , square root : 97.841709, error margin : -0.000000
+time : 0.001000 ms
+x : 9671.000000 , square root : 98.341243, error margin : 0.000000
+time : 0.001100 ms
+x : 9779.000000 , square root : 98.888826, error margin : -0.000000
+time : 0.001000 ms
+x : 9880.000000 , square root : 99.398189, error margin : 0.000000
+time : 0.001100 ms
+x : 9985.000000 , square root : 99.924972, error margin : -0.000000
+time : 0.001000 ms
+x : 10093.000000 , square root : 100.463924, error margin : 0.000000
+time : 0.001000 ms
+x : 10204.000000 , square root : 101.014850, error margin : 0.000000
+time : 0.001100 ms
+x : 10312.000000 , square root : 101.548018, error margin : -0.000000
+time : 0.001100 ms
+x : 10416.000000 , square root : 102.058807, error margin : -0.000000
+time : 0.001100 ms
+x : 10527.000000 , square root : 102.601170, error margin : -0.000000
+time : 0.001100 ms
+x : 10635.000000 , square root : 103.126136, error margin : 0.000000
+time : 0.001000 ms
+x : 10739.000000 , square root : 103.629146, error margin : -0.000000
+time : 0.001000 ms
+x : 10844.000000 , square root : 104.134528, error margin : 0.000000
+time : 0.001100 ms
+x : 10948.000000 , square root : 104.632691, error margin : -0.000000
+time : 0.001100 ms
+x : 11053.000000 , square root : 105.133249, error margin : 0.000000
+time : 0.001100 ms
+x : 11161.000000 , square root : 105.645634, error margin : -0.000000
+time : 0.001100 ms
+x : 11268.000000 , square root : 106.150836, error margin : 0.000000
+time : 0.001100 ms
+x : 11373.000000 , square root : 106.644268, error margin : -0.000000
+time : 0.001100 ms
+x : 11477.000000 , square root : 107.130761, error margin : 0.000000
+time : 0.001100 ms
+x : 11585.000000 , square root : 107.633638, error margin : -0.000000
+time : 0.001100 ms
+x : 11693.000000 , square root : 108.134176, error margin : 0.000000
+time : 0.001100 ms
+x : 11797.000000 , square root : 108.613995, error margin : -0.000000
+time : 0.001100 ms
+x : 11902.000000 , square root : 109.096288, error margin : 0.000000
+time : 0.001100 ms
+x : 12010.000000 , square root : 109.590146, error margin : -0.000000
+time : 0.001100 ms
+x : 12117.000000 , square root : 110.077246, error margin : 0.000000
+time : 0.001100 ms
+x : 12228.000000 , square root : 110.580288, error margin : -0.000000
+time : 0.001100 ms
+x : 12336.000000 , square root : 111.067547, error margin : 0.000000
+time : 0.001100 ms
+x : 12444.000000 , square root : 111.552678, error margin : -0.000000
+time : 0.001100 ms
+x : 12548.000000 , square root : 112.017856, error margin : -0.000000
+time : 0.001100 ms
+x : 12656.000000 , square root : 112.498889, error margin : 0.000000
+time : 0.001100 ms
+x : 12764.000000 , square root : 112.977874, error margin : 0.000000
+time : 0.001100 ms
+x : 12862.000000 , square root : 113.410758, error margin : 0.000000
+time : 0.001100 ms
+x : 12970.000000 , square root : 113.885908, error margin : -0.000000
+time : 0.001100 ms
+x : 13515.000000 , square root : 116.254032, error margin : 0.000000
+time : 0.001200 ms
+x : 13629.000000 , square root : 116.743308, error margin : -0.000000
+time : 0.001100 ms
+x : 13737.000000 , square root : 117.204949, error margin : 0.000000
+time : 0.001100 ms
+x : 13842.000000 , square root : 117.652029, error margin : -0.000000
+time : 0.001100 ms
+x : 13949.000000 , square root : 118.105885, error margin : 0.000000
+time : 0.001100 ms
+x : 14057.000000 , square root : 118.562220, error margin : -0.000000
+time : 0.001100 ms
+x : 14165.000000 , square root : 119.016806, error margin : -0.000000
+time : 0.001100 ms
+x : 14273.000000 , square root : 119.469661, error margin : 0.000000
+time : 0.001100 ms
+x : 14377.000000 , square root : 119.904128, error margin : -0.000000
+time : 0.001100 ms
+x : 14485.000000 , square root : 120.353646, error margin : 0.000000
+time : 0.001200 ms
+x : 14596.000000 , square root : 120.813906, error margin : -0.000000
+time : 0.001100 ms
+x : 14704.000000 , square root : 121.260051, error margin : 0.000000
+time : 0.001200 ms
+x : 14811.000000 , square root : 121.700452, error margin : -0.000000
+time : 0.001100 ms
+x : 14919.000000 , square root : 122.143358, error margin : 0.000000
+time : 0.001200 ms
+x : 15030.000000 , square root : 122.596900, error margin : -0.000000
+time : 0.001100 ms
+x : 15135.000000 , square root : 123.024388, error margin : 0.000000
+time : 0.001100 ms
+x : 15236.000000 , square root : 123.434193, error margin : 0.000000
+time : 0.001100 ms
+x : 15344.000000 , square root : 123.870901, error margin : -0.000000
+time : 0.001100 ms
+x : 15452.000000 , square root : 124.306074, error margin : 0.000000
+time : 0.001100 ms
+x : 15556.000000 , square root : 124.723695, error margin : -0.000000
+time : 0.001200 ms
+x : 15664.000000 , square root : 125.155903, error margin : 0.000000
+time : 0.001100 ms
+x : 15768.000000 , square root : 125.570697, error margin : -0.000000
+time : 0.001200 ms
+x : 15879.000000 , square root : 126.011904, error margin : 0.000000
+time : 0.001100 ms
+x : 15987.000000 , square root : 126.439709, error margin : 0.000000
+time : 0.001100 ms
+x : 16092.000000 , square root : 126.854247, error margin : -0.000000
+time : 0.001200 ms
+x : 16206.000000 , square root : 127.302789, error margin : 0.000000
+time : 0.001100 ms
+x : 16310.000000 , square root : 127.710610, error margin : -0.000000
+time : 0.001200 ms
+x : 16418.000000 , square root : 128.132744, error margin : 0.000000
+time : 0.001200 ms
+x : 16529.000000 , square root : 128.565159, error margin : -0.000000
+time : 0.001100 ms
+x : 16637.000000 , square root : 128.984495, error margin : 0.000000
+time : 0.001100 ms
+x : 16748.000000 , square root : 129.414064, error margin : 0.000000
+time : 0.001200 ms
+x : 16859.000000 , square root : 129.842212, error margin : -0.000000
+time : 0.001200 ms
+x : 16973.000000 , square root : 130.280467, error margin : 0.000000
+time : 0.001100 ms
+x : 17078.000000 , square root : 130.682822, error margin : -0.000000
+time : 0.001200 ms
+x : 17189.000000 , square root : 131.106827, error margin : 0.000000
+time : 0.001100 ms
+x : 17297.000000 , square root : 131.518060, error margin : -0.000000
+time : 0.001200 ms
+x : 17408.000000 , square root : 131.939380, error margin : 0.000000
+time : 0.001200 ms
+x : 17509.000000 , square root : 132.321578, error margin : 0.000000
+time : 0.001200 ms
+x : 17620.000000 , square root : 132.740348, error margin : -0.000000
+time : 0.001200 ms
+x : 17731.000000 , square root : 133.157801, error margin : 0.000000
+time : 0.001100 ms
+x : 17839.000000 , square root : 133.562719, error margin : -0.000000
+time : 0.001200 ms
+x : 17946.000000 , square root : 133.962681, error margin : 0.000000
+time : 0.001200 ms
+x : 18057.000000 , square root : 134.376337, error margin : 0.000000
+time : 0.001300 ms
+x : 18172.000000 , square root : 134.803561, error margin : -0.000000
+time : 0.001300 ms
+x : 18286.000000 , square root : 135.225737, error margin : 0.000000
+time : 0.001100 ms
+x : 18394.000000 , square root : 135.624482, error margin : -0.000000
+time : 0.001200 ms
+x : 18933.000000 , square root : 137.597238, error margin : -0.000000
+time : 0.001300 ms
+x : 19053.000000 , square root : 138.032605, error margin : -0.000000
+time : 0.001300 ms
+x : 19168.000000 , square root : 138.448546, error margin : 0.000000
+time : 0.001200 ms
+x : 19279.000000 , square root : 138.848839, error margin : -0.000000
+time : 0.001100 ms
+x : 19387.000000 , square root : 139.237208, error margin : 0.000000
+time : 0.001300 ms
+x : 19498.000000 , square root : 139.635239, error margin : -0.000000
+time : 0.001200 ms
+x : 19605.000000 , square root : 140.017856, error margin : 0.000000
+time : 0.001200 ms
+x : 19716.000000 , square root : 140.413675, error margin : 0.000000
+time : 0.001200 ms
+x : 19827.000000 , square root : 140.808380, error margin : -0.000000
+time : 0.001200 ms
+x : 19942.000000 , square root : 141.216146, error margin : 0.000000
+time : 0.001200 ms
+x : 20049.000000 , square root : 141.594491, error margin : -0.000000
+time : 0.001300 ms
+x : 20157.000000 , square root : 141.975350, error margin : 0.000000
+time : 0.001200 ms
+x : 20262.000000 , square root : 142.344652, error margin : 0.000000
+time : 0.001200 ms
+x : 20369.000000 , square root : 142.720006, error margin : -0.000000
+time : 0.001200 ms
+x : 20481.000000 , square root : 143.111844, error margin : 0.000000
+time : 0.001200 ms
+x : 20592.000000 , square root : 143.499129, error margin : 0.000000
+time : 0.001200 ms
+x : 20703.000000 , square root : 143.885371, error margin : -0.000000
+time : 0.001200 ms
+x : 20814.000000 , square root : 144.270579, error margin : 0.000000
+time : 0.001200 ms
+x : 20921.000000 , square root : 144.640935, error margin : -0.000000
+time : 0.001300 ms
+x : 21036.000000 , square root : 145.037926, error margin : -0.000000
+time : 0.001200 ms
+x : 21147.000000 , square root : 145.420081, error margin : 0.000000
+time : 0.001200 ms
+x : 21258.000000 , square root : 145.801235, error margin : -0.000000
+time : 0.001300 ms
+x : 21369.000000 , square root : 146.181394, error margin : 0.000000
+time : 0.001200 ms
+x : 21477.000000 , square root : 146.550333, error margin : -0.000000
+time : 0.001300 ms
+x : 21588.000000 , square root : 146.928554, error margin : 0.000000
+time : 0.001200 ms
+x : 21699.000000 , square root : 147.305804, error margin : 0.000000
+time : 0.001300 ms
+x : 21810.000000 , square root : 147.682091, error margin : -0.000000
+time : 0.001200 ms
+x : 21921.000000 , square root : 148.057421, error margin : 0.000000
+time : 0.001200 ms
+x : 22022.000000 , square root : 148.398113, error margin : 0.000000
+time : 0.001300 ms
+x : 22133.000000 , square root : 148.771637, error margin : -0.000000
+time : 0.001300 ms
+x : 22244.000000 , square root : 149.144226, error margin : 0.000000
+time : 0.001200 ms
+x : 22355.000000 , square root : 149.515885, error margin : -0.000000
+time : 0.001200 ms
+x : 22466.000000 , square root : 149.886624, error margin : -0.000000
+time : 0.001200 ms
+x : 22577.000000 , square root : 150.256447, error margin : 0.000000
+time : 0.001200 ms
+x : 22685.000000 , square root : 150.615404, error margin : -0.000000
+time : 0.001200 ms
+x : 22796.000000 , square root : 150.983443, error margin : 0.000000
+time : 0.001200 ms
+x : 22907.000000 , square root : 151.350586, error margin : 0.000000
+time : 0.001200 ms
+x : 23015.000000 , square root : 151.706954, error margin : -0.000000
+time : 0.001300 ms
+x : 23129.000000 , square root : 152.082215, error margin : 0.000000
+time : 0.001400 ms
+x : 23246.000000 , square root : 152.466390, error margin : 0.000000
+time : 0.001300 ms
+x : 23357.000000 , square root : 152.829971, error margin : -0.000000
+time : 0.001300 ms
+x : 23472.000000 , square root : 153.205744, error margin : 0.000000
+time : 0.001200 ms
+x : 23583.000000 , square root : 153.567575, error margin : -0.000000
+time : 0.001300 ms
+x : 23694.000000 , square root : 153.928555, error margin : 0.000000
+time : 0.001300 ms
+x : 23805.000000 , square root : 154.288690, error margin : 0.000000
+time : 0.001300 ms
+x : 23919.000000 , square root : 154.657687, error margin : -0.000000
+time : 0.001200 ms
+x : 24030.000000 , square root : 155.016128, error margin : -0.000000
+time : 0.001200 ms
+x : 24602.000000 , square root : 156.850247, error margin : -0.000000
+time : 0.001400 ms
+x : 24719.000000 , square root : 157.222772, error margin : 0.000000
+time : 0.001300 ms
+x : 24830.000000 , square root : 157.575379, error margin : -0.000000
+time : 0.001300 ms
+x : 24941.000000 , square root : 157.927198, error margin : 0.000000
+time : 0.001300 ms
+x : 25046.000000 , square root : 158.259281, error margin : 0.000000
+time : 0.001300 ms
+x : 25157.000000 , square root : 158.609584, error margin : -0.000000
+time : 0.001300 ms
+x : 25268.000000 , square root : 158.959114, error margin : -0.000000
+time : 0.001300 ms
+x : 25382.000000 , square root : 159.317293, error margin : 0.000000
+time : 0.001300 ms
+x : 25496.000000 , square root : 159.674669, error margin : -0.000000
+time : 0.001200 ms
+x : 25607.000000 , square root : 160.021874, error margin : 0.000000
+time : 0.001300 ms
+x : 25715.000000 , square root : 160.358972, error margin : 0.000000
+time : 0.001300 ms
+x : 25833.000000 , square root : 160.726476, error margin : -0.000000
+time : 0.001200 ms
+x : 25944.000000 , square root : 161.071413, error margin : 0.000000
+time : 0.001300 ms
+x : 26048.000000 , square root : 161.393928, error margin : 0.000000
+time : 0.001300 ms
+x : 26163.000000 , square root : 161.749807, error margin : -0.000000
+time : 0.001200 ms
+x : 26274.000000 , square root : 162.092566, error margin : 0.000000
+time : 0.001300 ms
+x : 26388.000000 , square root : 162.443836, error margin : 0.000000
+time : 0.001300 ms
+x : 26502.000000 , square root : 162.794349, error margin : -0.000000
+time : 0.001300 ms
+x : 26617.000000 , square root : 163.147173, error margin : 0.000000
+time : 0.001300 ms
+x : 26728.000000 , square root : 163.487003, error margin : 0.000000
+time : 0.001300 ms
+x : 26842.000000 , square root : 163.835283, error margin : -0.000000
+time : 0.001300 ms
+x : 26956.000000 , square root : 164.182825, error margin : 0.000000
+time : 0.001300 ms
+x : 27070.000000 , square root : 164.529633, error margin : -0.000000
+time : 0.001300 ms
+x : 27181.000000 , square root : 164.866613, error margin : -0.000000
+time : 0.001300 ms
+x : 27296.000000 , square root : 165.215011, error margin : 0.000000
+time : 0.001300 ms
+x : 27410.000000 , square root : 165.559657, error margin : -0.000000
+time : 0.001300 ms
+x : 27521.000000 , square root : 165.894545, error margin : -0.000000
+time : 0.001400 ms
+x : 27639.000000 , square root : 166.249812, error margin : 0.000000
+time : 0.001300 ms
+x : 27753.000000 , square root : 166.592317, error margin : -0.000000
+time : 0.001300 ms
+x : 27867.000000 , square root : 166.934119, error margin : -0.000000
+time : 0.001300 ms
+x : 27982.000000 , square root : 167.278211, error margin : 0.000000
+time : 0.001300 ms
+x : 28093.000000 , square root : 167.609666, error margin : -0.000000
+time : 0.001300 ms
+x : 28207.000000 , square root : 167.949397, error margin : -0.000000
+time : 0.001300 ms
+x : 28324.000000 , square root : 168.297356, error margin : 0.000000
+time : 0.001300 ms
+x : 28435.000000 , square root : 168.626807, error margin : -0.000000
+time : 0.001300 ms
+x : 28550.000000 , square root : 168.967452, error margin : -0.000000
+time : 0.001300 ms
+x : 28664.000000 , square root : 169.304459, error margin : 0.000000
+time : 0.001300 ms
+x : 28778.000000 , square root : 169.640797, error margin : -0.000000
+time : 0.001300 ms
+x : 28889.000000 , square root : 169.967644, error margin : 0.000000
+time : 0.001300 ms
+x : 28994.000000 , square root : 170.276246, error margin : 0.000000
+time : 0.001300 ms
+x : 29105.000000 , square root : 170.601876, error margin : -0.000000
+time : 0.001300 ms
+x : 29219.000000 , square root : 170.935660, error margin : -0.000000
+time : 0.001300 ms
+x : 29334.000000 , square root : 171.271714, error margin : 0.000000
+time : 0.001400 ms
+x : 29448.000000 , square root : 171.604196, error margin : -0.000000
+time : 0.001300 ms
+x : 29559.000000 , square root : 171.927310, error margin : 0.000000
+time : 0.001300 ms
+x : 29673.000000 , square root : 172.258527, error margin : 0.000000
+time : 0.001500 ms
+x : 30232.000000 , square root : 173.873517, error margin : -0.000000
+time : 0.001400 ms
+x : 30349.000000 , square root : 174.209644, error margin : 0.000000
+time : 0.001400 ms
+x : 30460.000000 , square root : 174.527935, error margin : -0.000000
+time : 0.001400 ms
+x : 30578.000000 , square root : 174.865663, error margin : -0.000000
+time : 0.001300 ms
+x : 30689.000000 , square root : 175.182762, error margin : 0.000000
+time : 0.001400 ms
+x : 30803.000000 , square root : 175.507835, error margin : -0.000000
+time : 0.001400 ms
+x : 30917.000000 , square root : 175.832306, error margin : -0.000000
+time : 0.001400 ms
+x : 31032.000000 , square root : 176.159019, error margin : 0.000000
+time : 0.001400 ms
+x : 31149.000000 , square root : 176.490793, error margin : 0.000000
+time : 0.001300 ms
+x : 31260.000000 , square root : 176.804977, error margin : -0.000000
+time : 0.001400 ms
+x : 31374.000000 , square root : 177.127073, error margin : 0.000000
+time : 0.001400 ms
+x : 31489.000000 , square root : 177.451402, error margin : 0.000000
+time : 0.001300 ms
+x : 31600.000000 , square root : 177.763888, error margin : -0.000000
+time : 0.001300 ms
+x : 31711.000000 , square root : 178.075827, error margin : -0.000000
+time : 0.001400 ms
+x : 31828.000000 , square root : 178.404036, error margin : 0.000000
+time : 0.001300 ms
+x : 31939.000000 , square root : 178.714857, error margin : -0.000000
+time : 0.001300 ms
+x : 32050.000000 , square root : 179.025138, error margin : 0.000000
+time : 0.001300 ms
+x : 32155.000000 , square root : 179.318153, error margin : 0.000000
+time : 0.001300 ms
+x : 32266.000000 , square root : 179.627392, error margin : -0.000000
+time : 0.001400 ms
+x : 32380.000000 , square root : 179.944436, error margin : 0.000000
+time : 0.001300 ms
+x : 32498.000000 , square root : 180.272017, error margin : 0.000000
+time : 0.001300 ms
+x : 32612.000000 , square root : 180.587929, error margin : -0.000000
+time : 0.001400 ms
+x : 32726.000000 , square root : 180.903289, error margin : -0.000000
+time : 0.001400 ms
+x : 76.000000 , square root : 8.717798, error margin : -0.000004
+time : 0.000800 ms
+x : 190.000000 , square root : 13.784049, error margin : -0.000000
+time : 0.000900 ms
+x : 295.000000 , square root : 17.175564, error margin : 0.000000
+time : 0.000800 ms
+x : 389.000000 , square root : 19.723083, error margin : -0.000000
+time : 0.000800 ms
+x : 487.000000 , square root : 22.068076, error margin : 0.000000
+time : 0.000700 ms
+x : 582.000000 , square root : 24.124676, error margin : 0.000000
+time : 0.000700 ms
+x : 674.000000 , square root : 25.961510, error margin : -0.000000
+time : 0.000900 ms
+x : 775.000000 , square root : 27.838822, error margin : -0.000000
+time : 0.000800 ms
+x : 870.000000 , square root : 29.495762, error margin : 0.000002
+time : 0.000900 ms
+x : 974.000000 , square root : 31.208973, error margin : 0.000000
+time : 0.000700 ms
+x : 1069.000000 , square root : 32.695565, error margin : -0.000000
+time : 0.000800 ms
+x : 1163.000000 , square root : 34.102786, error margin : 0.000000
+time : 0.000800 ms
+x : 1261.000000 , square root : 35.510562, error margin : -0.000001
+time : 0.000800 ms
+x : 1363.000000 , square root : 36.918830, error margin : -0.000000
+time : 0.000800 ms
+x : 1461.000000 , square root : 38.223030, error margin : 0.000000
+time : 0.000800 ms
+x : 1559.000000 , square root : 39.484174, error margin : 0.000001
+time : 0.000800 ms
+x : 1657.000000 , square root : 40.706265, error margin : -0.000000
+time : 0.000800 ms
+x : 1751.000000 , square root : 41.844952, error margin : -0.000000
+time : 0.000900 ms
+x : 1849.000000 , square root : 43.000000, error margin : 0.000000
+time : 0.000900 ms
+x : 1944.000000 , square root : 44.090815, error margin : 0.000000
+time : 0.000900 ms
+x : 2042.000000 , square root : 45.188494, error margin : 0.000000
+time : 0.000900 ms
+x : 2140.000000 , square root : 46.260134, error margin : 0.000000
+time : 0.000800 ms
+x : 2235.000000 , square root : 47.275787, error margin : 0.000000
+time : 0.000900 ms
+x : 2329.000000 , square root : 48.259714, error margin : 0.000000
+time : 0.000900 ms
+x : 3378.000000 , square root : 58.120564, error margin : 0.000000
+time : 0.001000 ms
+x : 3482.000000 , square root : 59.008474, error margin : -0.000000
+time : 0.001000 ms
+x : 3593.000000 , square root : 59.941638, error margin : -0.000000
+time : 0.000900 ms
+x : 3694.000000 , square root : 60.778286, error margin : -0.000000
+time : 0.001000 ms
+x : 3792.000000 , square root : 61.579217, error margin : -0.000000
+time : 0.001000 ms
+x : 3890.000000 , square root : 62.369865, error margin : 0.000000
+time : 0.000900 ms
+x : 3988.000000 , square root : 63.150614, error margin : 0.000000
+time : 0.000900 ms
+x : 4089.000000 , square root : 63.945289, error margin : -0.000000
+time : 0.000900 ms
+x : 4187.000000 , square root : 64.707032, error margin : -0.000000
+time : 0.000900 ms
+x : 4285.000000 , square root : 65.459911, error margin : 0.000000
+time : 0.000900 ms
+x : 4387.000000 , square root : 66.234432, error margin : 0.000000
+time : 0.000900 ms
+x : 4488.000000 , square root : 66.992537, error margin : 0.000000
+time : 0.000900 ms
+x : 4592.000000 , square root : 67.764297, error margin : -0.000000
+time : 0.000900 ms
+x : 4694.000000 , square root : 68.512773, error margin : -0.000000
+time : 0.000900 ms
+x : 4795.000000 , square root : 69.245939, error margin : 0.000000
+time : 0.000900 ms
+x : 4896.000000 , square root : 69.971423, error margin : -0.000000
+time : 0.000900 ms
+x : 5000.000000 , square root : 70.710678, error margin : -0.000000
+time : 0.000900 ms
+x : 5108.000000 , square root : 71.470274, error margin : 0.000000
+time : 0.000900 ms
+x : 5216.000000 , square root : 72.221880, error margin : 0.000000
+time : 0.000900 ms
+x : 5317.000000 , square root : 72.917762, error margin : -0.000000
+time : 0.000900 ms
+x : 5422.000000 , square root : 73.634231, error margin : -0.000000
+time : 0.000900 ms
+x : 5523.000000 , square root : 74.316889, error margin : 0.000000
+time : 0.000900 ms
+x : 5624.000000 , square root : 74.993333, error margin : -0.000000
+time : 0.000900 ms
+x : 5729.000000 , square root : 75.690158, error margin : -0.000000
+time : 0.000900 ms
+x : 5827.000000 , square root : 76.334789, error margin : 0.000000
+time : 0.001000 ms
+x : 5931.000000 , square root : 77.012986, error margin : -0.000000
+time : 0.001000 ms
+x : 6036.000000 , square root : 77.691698, error margin : -0.000000
+time : 0.000900 ms
+x : 6137.000000 , square root : 78.339007, error margin : 0.000000
+time : 0.001000 ms
+x : 6238.000000 , square root : 78.981010, error margin : -0.000000
+time : 0.001000 ms
+x : 6343.000000 , square root : 79.642953, error margin : -0.000000
+time : 0.000900 ms
+x : 6444.000000 , square root : 80.274529, error margin : 0.000000
+time : 0.001000 ms
+x : 6545.000000 , square root : 80.901174, error margin : -0.000000
+time : 0.001000 ms
+x : 6646.000000 , square root : 81.523003, error margin : -0.000000
+time : 0.001000 ms
+x : 6748.000000 , square root : 82.146211, error margin : 0.000000
+time : 0.001100 ms
+x : 6852.000000 , square root : 82.776808, error margin : -0.000000
+time : 0.001000 ms
+x : 6953.000000 , square root : 83.384651, error margin : 0.000000
+time : 0.001000 ms
+x : 7055.000000 , square root : 83.994047, error margin : 0.000000
+time : 0.001000 ms
+x : 7159.000000 , square root : 84.610874, error margin : -0.000000
+time : 0.001000 ms
+x : 7260.000000 , square root : 85.205634, error margin : 0.000000
+time : 0.001000 ms
+x : 7362.000000 , square root : 85.802098, error margin : -0.000000
+time : 0.001000 ms
+x : 7463.000000 , square root : 86.388657, error margin : 0.000000
+time : 0.001000 ms
+x : 7567.000000 , square root : 86.988505, error margin : 0.000000
+time : 0.001000 ms
+x : 7662.000000 , square root : 87.532851, error margin : -0.000000
+time : 0.001000 ms
+x : 7766.000000 , square root : 88.124911, error margin : 0.000000
+time : 0.001000 ms
+x : 7868.000000 , square root : 88.701747, error margin : -0.000000
+time : 0.001000 ms
+x : 7972.000000 , square root : 89.286057, error margin : 0.000000
+time : 0.001000 ms
+x : 8073.000000 , square root : 89.849875, error margin : -0.000000
+time : 0.001000 ms
+x : 10062.000000 , square root : 100.309521, error margin : 0.000000
+time : 0.001100 ms
+x : 10183.000000 , square root : 100.910852, error margin : -0.000000
+time : 0.001000 ms
+x : 10291.000000 , square root : 101.444566, error margin : 0.000000
+time : 0.001100 ms
+x : 10398.000000 , square root : 101.970584, error margin : 0.000000
+time : 0.001000 ms
+x : 10496.000000 , square root : 102.449988, error margin : 0.000000
+time : 0.001100 ms
+x : 10604.000000 , square root : 102.975725, error margin : -0.000000
+time : 0.001000 ms
+x : 10712.000000 , square root : 103.498792, error margin : 0.000000
+time : 0.001100 ms
+x : 10820.000000 , square root : 104.019229, error margin : 0.000000
+time : 0.001100 ms
+x : 10918.000000 , square root : 104.489234, error margin : 0.000000
+time : 0.001100 ms
+x : 11025.000000 , square root : 105.000000, error margin : 0.000000
+time : 0.001000 ms
+x : 11127.000000 , square root : 105.484596, error margin : 0.000000
+time : 0.001000 ms
+x : 11231.000000 , square root : 105.976412, error margin : -0.000000
+time : 0.001200 ms
+x : 11346.000000 , square root : 106.517604, error margin : -0.000000
+time : 0.001100 ms
+x : 11453.000000 , square root : 107.018690, error margin : -0.000000
+time : 0.001000 ms
+x : 11561.000000 , square root : 107.522091, error margin : -0.000000
+time : 0.001000 ms
+x : 11669.000000 , square root : 108.023146, error margin : 0.000000
+time : 0.001000 ms
+x : 11767.000000 , square root : 108.475804, error margin : 0.000000
+time : 0.001100 ms
+x : 11871.000000 , square root : 108.954119, error margin : -0.000000
+time : 0.001100 ms
+x : 11979.000000 , square root : 109.448618, error margin : 0.000000
+time : 0.001100 ms
+x : 12084.000000 , square root : 109.927249, error margin : -0.000000
+time : 0.001100 ms
+x : 12191.000000 , square root : 110.412862, error margin : 0.000000
+time : 0.001000 ms
+x : 12299.000000 , square root : 110.900857, error margin : -0.000000
+time : 0.001100 ms
+x : 12407.000000 , square root : 111.386714, error margin : 0.000000
+time : 0.001100 ms
+x : 12515.000000 , square root : 111.870461, error margin : -0.000000
+time : 0.001100 ms
+x : 12622.000000 , square root : 112.347675, error margin : 0.000000
+time : 0.001100 ms
+x : 12730.000000 , square root : 112.827302, error margin : -0.000000
+time : 0.001100 ms
+x : 12838.000000 , square root : 113.304898, error margin : 0.000000
+time : 0.001100 ms
+x : 12942.000000 , square root : 113.762911, error margin : -0.000000
+time : 0.001100 ms
+x : 13050.000000 , square root : 114.236597, error margin : 0.000000
+time : 0.001100 ms
+x : 13155.000000 , square root : 114.695248, error margin : -0.000000
+time : 0.001200 ms
+x : 13262.000000 , square root : 115.160757, error margin : 0.000000
+time : 0.001100 ms
+x : 13370.000000 , square root : 115.628716, error margin : -0.000000
+time : 0.001200 ms
+x : 13478.000000 , square root : 116.094789, error margin : 0.000000
+time : 0.001100 ms
+x : 13586.000000 , square root : 116.558998, error margin : -0.000000
+time : 0.001200 ms
+x : 13697.000000 , square root : 117.034183, error margin : 0.000000
+time : 0.001100 ms
+x : 13808.000000 , square root : 117.507447, error margin : -0.000000
+time : 0.001100 ms
+x : 13916.000000 , square root : 117.966097, error margin : -0.000000
+time : 0.001100 ms
+x : 14023.000000 , square root : 118.418749, error margin : 0.000000
+time : 0.001200 ms
+x : 14134.000000 , square root : 118.886500, error margin : -0.000000
+time : 0.001200 ms
+x : 14242.000000 , square root : 119.339851, error margin : 0.000000
+time : 0.001200 ms
+x : 14350.000000 , square root : 119.791486, error margin : -0.000000
+time : 0.001200 ms
+x : 14458.000000 , square root : 120.241424, error margin : 0.000000
+time : 0.001200 ms
+x : 14565.000000 , square root : 120.685542, error margin : -0.000000
+time : 0.001200 ms
+x : 14673.000000 , square root : 121.132159, error margin : 0.000000
+time : 0.001200 ms
+x : 14781.000000 , square root : 121.577136, error margin : -0.000000
+time : 0.001200 ms
+x : 14892.000000 , square root : 122.032782, error margin : 0.000000
+time : 0.001200 ms
+x : 15003.000000 , square root : 122.486734, error margin : 0.000000
+time : 0.001100 ms
+x : 15555.000000 , square root : 124.719686, error margin : -0.000000
+time : 0.001200 ms
+x : 15669.000000 , square root : 125.175876, error margin : 0.000000
+time : 0.001100 ms
+x : 15780.000000 , square root : 125.618470, error margin : -0.000000
+time : 0.001100 ms
+x : 15888.000000 , square root : 126.047610, error margin : 0.000000
+time : 0.001100 ms
+x : 15989.000000 , square root : 126.447618, error margin : 0.000000
+time : 0.001100 ms
+x : 16097.000000 , square root : 126.873953, error margin : -0.000000
+time : 0.001100 ms
+x : 16205.000000 , square root : 127.298861, error margin : 0.000000
+time : 0.001200 ms
+x : 16312.000000 , square root : 127.718440, error margin : -0.000000
+time : 0.001200 ms
+x : 16423.000000 , square root : 128.152253, error margin : 0.000000
+time : 0.001100 ms
+x : 16531.000000 , square root : 128.572936, error margin : -0.000000
+time : 0.001200 ms
+x : 16642.000000 , square root : 129.003876, error margin : -0.000000
+time : 0.001100 ms
+x : 16753.000000 , square root : 129.433381, error margin : 0.000000
+time : 0.001100 ms
+x : 16864.000000 , square root : 129.861465, error margin : -0.000000
+time : 0.001200 ms
+x : 16975.000000 , square root : 130.288142, error margin : 0.000000
+time : 0.001200 ms
+x : 17086.000000 , square root : 130.713427, error margin : -0.000000
+time : 0.001200 ms
+x : 17201.000000 , square root : 131.152583, error margin : 0.000000
+time : 0.001200 ms
+x : 17312.000000 , square root : 131.575074, error margin : -0.000000
+time : 0.001200 ms
+x : 17423.000000 , square root : 131.996212, error margin : 0.000000
+time : 0.001100 ms
+x : 17534.000000 , square root : 132.416011, error margin : 0.000000
+time : 0.001100 ms
+x : 17642.000000 , square root : 132.823191, error margin : -0.000000
+time : 0.001200 ms
+x : 17749.000000 , square root : 133.225373, error margin : 0.000000
+time : 0.001200 ms
+x : 17857.000000 , square root : 133.630086, error margin : -0.000000
+time : 0.001200 ms
+x : 17968.000000 , square root : 134.044769, error margin : -0.000000
+time : 0.001300 ms
+x : 18082.000000 , square root : 134.469327, error margin : 0.000000
+time : 0.001100 ms
+x : 18190.000000 , square root : 134.870308, error margin : -0.000000
+time : 0.001200 ms
+x : 18301.000000 , square root : 135.281189, error margin : 0.000000
+time : 0.001200 ms
+x : 18412.000000 , square root : 135.690825, error margin : -0.000000
+time : 0.001200 ms
+x : 18523.000000 , square root : 136.099229, error margin : 0.000000
+time : 0.001200 ms
+x : 18634.000000 , square root : 136.506410, error margin : -0.000000
+time : 0.001200 ms
+x : 18742.000000 , square root : 136.901424, error margin : -0.000000
+time : 0.001200 ms
+x : 18853.000000 , square root : 137.306227, error margin : 0.000000
+time : 0.001100 ms
+x : 18961.000000 , square root : 137.698947, error margin : -0.000000
+time : 0.001200 ms
+x : 19069.000000 , square root : 138.090550, error margin : -0.000000
+time : 0.001300 ms
+x : 19183.000000 , square root : 138.502708, error margin : -0.000000
+time : 0.001200 ms
+x : 19294.000000 , square root : 138.902844, error margin : 0.000000
+time : 0.001200 ms
+x : 19402.000000 , square root : 139.291062, error margin : 0.000000
+time : 0.001200 ms
+x : 19513.000000 , square root : 139.688940, error margin : -0.000000
+time : 0.001200 ms
+x : 19620.000000 , square root : 140.071410, error margin : 0.000000
+time : 0.001200 ms
+x : 19732.000000 , square root : 140.470638, error margin : 0.000000
+time : 0.001200 ms
+x : 19843.000000 , square root : 140.865184, error margin : -0.000000
+time : 0.001300 ms
+x : 19957.000000 , square root : 141.269246, error margin : 0.000000
+time : 0.001100 ms
+x : 20065.000000 , square root : 141.650980, error margin : -0.000000
+time : 0.001200 ms
+x : 20176.000000 , square root : 142.042247, error margin : 0.000000
+time : 0.001200 ms
+x : 20277.000000 , square root : 142.397331, error margin : 0.000000
+time : 0.001200 ms
+x : 20385.000000 , square root : 142.776048, error margin : -0.000000
+time : 0.001300 ms
+x : 20496.000000 , square root : 143.164241, error margin : 0.000000
+time : 0.001300 ms
+x : 21041.000000 , square root : 145.055162, error margin : -0.000000
+time : 0.001300 ms
+x : 21155.000000 , square root : 145.447585, error margin : 0.000000
+time : 0.001200 ms
+x : 21263.000000 , square root : 145.818380, error margin : -0.000000
+time : 0.001300 ms
+x : 21374.000000 , square root : 146.198495, error margin : 0.000000
+time : 0.001200 ms
+x : 21485.000000 , square root : 146.577624, error margin : -0.000000
+time : 0.001200 ms
+x : 21593.000000 , square root : 146.945568, error margin : -0.000000
+time : 0.001300 ms
+x : 21704.000000 , square root : 147.322775, error margin : 0.000000
+time : 0.001200 ms
+x : 21815.000000 , square root : 147.699018, error margin : -0.000000
+time : 0.001200 ms
+x : 21923.000000 , square root : 148.064175, error margin : 0.000000
+time : 0.001200 ms
+x : 22034.000000 , square root : 148.438539, error margin : 0.000000
+time : 0.001200 ms
+x : 22142.000000 , square root : 148.801882, error margin : -0.000000
+time : 0.001300 ms
+x : 22253.000000 , square root : 149.174395, error margin : 0.000000
+time : 0.001200 ms
+x : 22364.000000 , square root : 149.545980, error margin : -0.000000
+time : 0.001200 ms
+x : 22475.000000 , square root : 149.916644, error margin : 0.000000
+time : 0.001200 ms
+x : 22586.000000 , square root : 150.286393, error margin : 0.000000
+time : 0.001300 ms
+x : 22697.000000 , square root : 150.655236, error margin : -0.000000
+time : 0.001300 ms
+x : 22808.000000 , square root : 151.023177, error margin : 0.000000
+time : 0.001200 ms
+x : 22919.000000 , square root : 151.390224, error margin : 0.000000
+time : 0.001300 ms
+x : 23030.000000 , square root : 151.756384, error margin : -0.000000
+time : 0.001300 ms
+x : 23147.000000 , square root : 152.141382, error margin : 0.000000
+time : 0.001200 ms
+x : 23255.000000 , square root : 152.495902, error margin : 0.000000
+time : 0.001300 ms
