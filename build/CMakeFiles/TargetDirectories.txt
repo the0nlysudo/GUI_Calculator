@@ -1,3 +1,0 @@
-C:/Users/Mehdi B/Documents/NSCS/1st_semester/Algorithms and Static Data Structures/GUI_Calculator/build/CMakeFiles/GUI_Calculator.dir
-C:/Users/Mehdi B/Documents/NSCS/1st_semester/Algorithms and Static Data Structures/GUI_Calculator/build/CMakeFiles/edit_cache.dir
-C:/Users/Mehdi B/Documents/NSCS/1st_semester/Algorithms and Static Data Structures/GUI_Calculator/build/CMakeFiles/rebuild_cache.dir
